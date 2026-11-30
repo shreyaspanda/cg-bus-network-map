@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Chhattisgarh Bus Network Map</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b6e6e"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>.leaflet-image-layer,.leaflet-layer,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-pane,.leaflet-pane>canvas,.leaflet-pane>svg,.leaflet-tile,.leaflet-tile-container,.leaflet-zoom-box{position:absolute;left:0;top:0}.leaflet-container{overflow:hidden}.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-tile{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-user-drag:none}.leaflet-tile::selection{background:0 0}.leaflet-safari .leaflet-tile{image-rendering:-webkit-optimize-contrast}.leaflet-safari .leaflet-tile-container{width:1600px;height:1600px;-webkit-transform-origin:0 0}.leaflet-marker-icon,.leaflet-marker-shadow{display:block}.leaflet-container .leaflet-overlay-pane svg{max-width:none!important;max-height:none!important}.leaflet-container .leaflet-marker-pane img,.leaflet-container .leaflet-shadow-pane img,.leaflet-container .leaflet-tile,.leaflet-container .leaflet-tile-pane img,.leaflet-container img.leaflet-image-layer{max-width:none!important;max-height:none!important;width:auto;padding:0}.leaflet-container img.leaflet-tile{mix-blend-mode:plus-lighter}.leaflet-container.leaflet-touch-zoom{-ms-touch-action:pan-x pan-y;touch-action:pan-x pan-y}.leaflet-container.leaflet-touch-drag{-ms-touch-action:pinch-zoom;touch-action:none;touch-action:pinch-zoom}.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom{-ms-touch-action:none;touch-action:none}.leaflet-container{-webkit-tap-highlight-color:transparent}.leaflet-container a{-webkit-tap-highlight-color:rgba(51,181,229,.4)}.leaflet-tile{filter:inherit;visibility:hidden}.leaflet-tile-loaded{visibility:inherit}.leaflet-zoom-box{width:0;height:0;-moz-box-sizing:border-box;box-sizing:border-box;z-index:800}.leaflet-overlay-pane svg{-moz-user-select:none}.leaflet-pane{z-index:400}.leaflet-tile-pane{z-index:200}.leaflet-overlay-pane{z-index:400}.leaflet-shadow-pane{z-index:500}.leaflet-marker-pane{z-index:600}.leaflet-tooltip-pane{z-index:650}.leaflet-popup-pane{z-index:700}.leaflet-map-pane canvas{z-index:100}.leaflet-map-pane svg{z-index:200}.leaflet-vml-shape{width:1px;height:1px}.lvml{behavior:url(#default#VML);display:inline-block;position:absolute}.leaflet-control{position:relative;z-index:800;pointer-events:visiblePainted;pointer-events:auto}.leaflet-bottom,.leaflet-top{position:absolute;z-index:1000;pointer-events:none}.leaflet-top{top:0}.leaflet-right{right:0}.leaflet-bottom{bottom:0}.leaflet-left{left:0}.leaflet-control{float:left;clear:both}.leaflet-right .leaflet-control{float:right}.leaflet-top .leaflet-control{margin-top:10px}.leaflet-bottom .leaflet-control{margin-bottom:10px}.leaflet-left .leaflet-control{margin-left:10px}.leaflet-right .leaflet-control{margin-right:10px}.leaflet-fade-anim .leaflet-popup{opacity:0;-webkit-transition:opacity .2s linear;-moz-transition:opacity .2s linear;transition:opacity .2s linear}.leaflet-fade-anim .leaflet-map-pane .leaflet-popup{opacity:1}.leaflet-zoom-animated{-webkit-transform-origin:0 0;-ms-transform-origin:0 0;transform-origin:0 0}svg.leaflet-zoom-animated{will-change:transform}.leaflet-zoom-anim .leaflet-zoom-animated{-webkit-transition:-webkit-transform .25s cubic-bezier(0,0,.25,1);-moz-transition:-moz-transform .25s cubic-bezier(0,0,.25,1);transition:transform .25s cubic-bezier(0,0,.25,1)}.leaflet-pan-anim .leaflet-tile,.leaflet-zoom-anim .leaflet-tile{-webkit-transition:none;-moz-transition:none;transition:none}.leaflet-zoom-anim .leaflet-zoom-hide{visibility:hidden}.leaflet-interactive{cursor:pointer}.leaflet-grab{cursor:-webkit-grab;cursor:-moz-grab;cursor:grab}.leaflet-crosshair,.leaflet-crosshair .leaflet-interactive{cursor:crosshair}.leaflet-control,.leaflet-popup-pane{cursor:auto}.leaflet-dragging .leaflet-grab,.leaflet-dragging .leaflet-grab .leaflet-interactive,.leaflet-dragging .leaflet-marker-draggable{cursor:move;cursor:-webkit-grabbing;cursor:-moz-grabbing;cursor:grabbing}.leaflet-image-layer,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-pane>svg path,.leaflet-tile-container{pointer-events:none}.leaflet-image-layer.leaflet-interactive,.leaflet-marker-icon.leaflet-interactive,.leaflet-pane>svg path.leaflet-interactive,svg.leaflet-image-layer.leaflet-interactive path{pointer-events:visiblePainted;pointer-events:auto}.leaflet-container{background:#ddd;outline-offset:1px}.leaflet-container a{color:#0078a8}.leaflet-zoom-box{border:2px dotted #38f;background:rgba(255,255,255,.5)}.leaflet-container{font-family:"Helvetica Neue",Arial,Helvetica,sans-serif;font-size:12px;font-size:.75rem;line-height:1.5}.leaflet-bar{box-shadow:0 1px 5px rgba(0,0,0,.65);border-radius:4px}.leaflet-bar a{background-color:#fff;border-bottom:1px solid #ccc;width:26px;height:26px;line-height:26px;display:block;text-align:center;text-decoration:none;color:#000}.leaflet-bar a,.leaflet-control-layers-toggle{background-position:50% 50%;background-repeat:no-repeat;display:block}.leaflet-bar a:focus,.leaflet-bar a:hover{background-color:#f4f4f4}.leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px}.leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px;border-bottom:none}.leaflet-bar a.leaflet-disabled{cursor:default;background-color:#f4f4f4;color:#bbb}.leaflet-touch .leaflet-bar a{width:30px;height:30px;line-height:30px}.leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:2px;border-top-right-radius:2px}.leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:2px;border-bottom-right-radius:2px}.leaflet-control-zoom-in,.leaflet-control-zoom-out{font:bold 18px 'Lucida Console',Monaco,monospace;text-indent:1px}.leaflet-touch .leaflet-control-zoom-in,.leaflet-touch .leaflet-control-zoom-out{font-size:22px}.leaflet-control-layers{box-shadow:0 1px 5px rgba(0,0,0,.4);background:#fff;border-radius:5px}.leaflet-control-layers-toggle{background-image:none;width:36px;height:36px}.leaflet-retina .leaflet-control-layers-toggle{background-image:none;background-size:26px 26px}.leaflet-touch .leaflet-control-layers-toggle{width:44px;height:44px}.leaflet-control-layers .leaflet-control-layers-list,.leaflet-control-layers-expanded .leaflet-control-layers-toggle{display:none}.leaflet-control-layers-expanded .leaflet-control-layers-list{display:block;position:relative}.leaflet-control-layers-expanded{padding:6px 10px 6px 6px;color:#333;background:#fff}.leaflet-control-layers-scrollbar{overflow-y:scroll;overflow-x:hidden;padding-right:5px}.leaflet-control-layers-selector{margin-top:2px;position:relative;top:1px}.leaflet-control-layers label{display:block;font-size:13px;font-size:1.08333em}.leaflet-control-layers-separator{height:0;border-top:1px solid #ddd;margin:5px -10px 5px -6px}.leaflet-default-icon-path{background-image:none}.leaflet-container .leaflet-control-attribution{background:#fff;background:rgba(255,255,255,.8);margin:0}.leaflet-control-attribution,.leaflet-control-scale-line{padding:0 5px;color:#333;line-height:1.4}.leaflet-control-attribution a{text-decoration:none}.leaflet-control-attribution a:focus,.leaflet-control-attribution a:hover{text-decoration:underline}.leaflet-attribution-flag{display:inline!important;vertical-align:baseline!important;width:1em;height:.6669em}.leaflet-left .leaflet-control-scale{margin-left:5px}.leaflet-bottom .leaflet-control-scale{margin-bottom:5px}.leaflet-control-scale-line{border:2px solid #777;border-top:none;line-height:1.1;padding:2px 5px 1px;white-space:nowrap;-moz-box-sizing:border-box;box-sizing:border-box;background:rgba(255,255,255,.8);text-shadow:1px 1px #fff}.leaflet-control-scale-line:not(:first-child){border-top:2px solid #777;border-bottom:none;margin-top:-2px}.leaflet-control-scale-line:not(:first-child):not(:last-child){border-bottom:2px solid #777}.leaflet-touch .leaflet-bar,.leaflet-touch .leaflet-control-attribution,.leaflet-touch .leaflet-control-layers{box-shadow:none}.leaflet-touch .leaflet-bar,.leaflet-touch .leaflet-control-layers{border:2px solid rgba(0,0,0,.2);background-clip:padding-box}.leaflet-popup{position:absolute;text-align:center;margin-bottom:20px}.leaflet-popup-content-wrapper{padding:1px;text-align:left;border-radius:12px}.leaflet-popup-content{margin:13px 24px 13px 20px;line-height:1.3;font-size:13px;font-size:1.08333em;min-height:1px}.leaflet-popup-content p{margin:17px 0;margin:1.3em 0}.leaflet-popup-tip-container{width:40px;height:20px;position:absolute;left:50%;margin-top:-1px;margin-left:-20px;overflow:hidden;pointer-events:none}.leaflet-popup-tip{width:17px;height:17px;padding:1px;margin:-10px auto 0;pointer-events:auto;-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg)}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#fff;color:#333;box-shadow:0 3px 14px rgba(0,0,0,.4)}.leaflet-container a.leaflet-popup-close-button{position:absolute;top:0;right:0;border:none;text-align:center;width:24px;height:24px;font:16px/24px Tahoma,Verdana,sans-serif;color:#757575;text-decoration:none;background:0 0}.leaflet-container a.leaflet-popup-close-button:focus,.leaflet-container a.leaflet-popup-close-button:hover{color:#585858}.leaflet-popup-scrolled{overflow:auto}.leaflet-oldie .leaflet-popup-content-wrapper{-ms-zoom:1}.leaflet-oldie .leaflet-popup-tip{width:24px;margin:0 auto}.leaflet-oldie .leaflet-control-layers,.leaflet-oldie .leaflet-control-zoom,.leaflet-oldie .leaflet-popup-content-wrapper,.leaflet-oldie .leaflet-popup-tip{border:1px solid #999}.leaflet-div-icon{background:#fff;border:1px solid #666}.leaflet-tooltip{position:absolute;padding:6px;background-color:#fff;border:1px solid #fff;border-radius:3px;color:#222;white-space:nowrap;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.4)}.leaflet-tooltip.leaflet-interactive{cursor:pointer;pointer-events:auto}.leaflet-tooltip-bottom:before,.leaflet-tooltip-left:before,.leaflet-tooltip-right:before,.leaflet-tooltip-top:before{position:absolute;pointer-events:none;border:6px solid transparent;background:0 0;content:""}.leaflet-tooltip-bottom{margin-top:6px}.leaflet-tooltip-top{margin-top:-6px}.leaflet-tooltip-bottom:before,.leaflet-tooltip-top:before{left:50%;margin-left:-6px}.leaflet-tooltip-top:before{bottom:0;margin-bottom:-12px;border-top-color:#fff}.leaflet-tooltip-bottom:before{top:0;margin-top:-12px;margin-left:-6px;border-bottom-color:#fff}.leaflet-tooltip-left{margin-left:-6px}.leaflet-tooltip-right{margin-left:6px}.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{top:50%;margin-top:-6px}.leaflet-tooltip-left:before{right:0;margin-right:-12px;border-left-color:#fff}.leaflet-tooltip-right:before{left:0;margin-left:-12px;border-right-color:#fff}@media print{.leaflet-control{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style>
+<style>
+/* Layout idea: the map is the page. One panel carries everything else: a bottom sheet on a phone, a side panel on a desk. */
+:root{
+  --teal:#0b6e6e; --teal-d:#084f50; --gold:#c8962a; --gold-l:#f6e7c1;
+  --ink:#10222e; --mute:#5b6b76; --line:#d9e1e6; --paper:#ffffff; --wash:#f3f6f7;
+  --good:#1f8a4c; --warn:#c77700; --bad:#c0392b; --unk:#7b8794;
+  --f-display:Georgia,"Times New Roman",serif;
+  --f-body:"Noto Sans","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:var(--f-body);color:var(--ink);background:var(--wash);font-size:15px;line-height:1.4;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+#app{position:relative;height:100%;width:100%}
+#map{position:absolute;inset:0;background:#dfe6ee;z-index:0}
+.leaflet-container{font-family:var(--f-body);background:#dfe6ee}
+.leaflet-tile-pane{filter:brightness(1.3) contrast(1.02) saturate(1.1)}
+.leaflet-control-zoom a{width:36px;height:36px;line-height:36px;font-size:20px;color:var(--ink)}
+.leaflet-control-attribution{font-size:9.5px;line-height:1.25;background:rgba(255,255,255,.8);max-width:74vw;padding:1px 6px}
+.leaflet-top{top:58px}
+
+#top{position:absolute;left:0;right:0;top:0;z-index:900;display:flex;align-items:center;gap:10px;padding:8px 12px;background:rgba(255,255,255,.95);border-bottom:3px solid var(--gold);box-shadow:0 2px 10px rgba(16,34,46,.12)}
+#top h1{font-family:var(--f-display);font-size:17px;line-height:1.15;margin:0;font-weight:700;color:var(--teal-d);flex:1;min-width:0}
+#top h1 small{display:block;font-family:var(--f-body);font-weight:500;font-size:11.5px;color:var(--mute);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg{display:inline-flex;border:1.5px solid var(--teal);border-radius:8px;overflow:hidden;background:#fff;flex:none}
+.seg button{border:0;background:#fff;padding:7px 11px;font-weight:600;font-size:13px;min-height:36px}
+.seg button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.chipmode{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 7px;border-radius:5px;background:var(--gold-l);color:#6b4d08;flex:none}
+
+#panel{position:absolute;z-index:950;background:var(--paper);display:flex;flex-direction:column;box-shadow:0 -4px 22px rgba(16,34,46,.22)}
+#handle{flex:none;height:22px;display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none}
+#handle i{display:block;width:44px;height:5px;border-radius:3px;background:#b9c4cb}
+#tabs{flex:none;display:flex;border-bottom:1px solid var(--line);padding:0 8px;gap:2px}
+#tabs button{flex:1;border:0;background:none;padding:9px 4px 8px;font-weight:600;font-size:13.5px;color:var(--mute);border-bottom:3px solid transparent;min-height:42px}
+#tabs button[aria-selected="true"]{color:var(--teal-d);border-bottom-color:var(--teal)}
+#body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 14px 22px}
+@media (max-width:819px){
+  #panel{left:0;right:0;bottom:0;border-radius:16px 16px 0 0;height:46%;transition:height .22s ease}
+  #panel.s0{height:172px} #panel.s1{height:46%} #panel.s2{height:calc(100% - 62px)}
+}
+@media (min-width:820px){
+  #panel{top:0;right:0;bottom:0;width:410px;box-shadow:-4px 0 22px rgba(16,34,46,.18);padding-top:58px}
+  #handle{display:none}
+  #top{right:410px}
+  #top h1{font-size:19px}
+}
+h2{font-family:var(--f-display);font-size:17px;margin:2px 0 8px;color:var(--teal-d);text-wrap:balance}
+h3{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:16px 0 6px;font-weight:700}
+p{margin:6px 0}
+.small{font-size:12.5px;color:var(--mute)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:var(--wash);border:1px solid var(--line);border-radius:10px;padding:8px 9px;min-width:0}
+.tile b{display:block;font-size:20px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--teal-d);font-weight:700}
+.tile span{display:block;font-size:11.5px;color:var(--mute);margin-top:2px;line-height:1.2}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.dim{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--teal);border-radius:9px;overflow:hidden}
+.dim button{border:0;background:#fff;padding:8px 4px;font-size:12.5px;font-weight:600;min-height:40px;border-right:1px solid var(--line);line-height:1.15}
+.dim button:last-child{border-right:0}
+.dim button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:5px 12px;margin-top:8px;font-size:12.5px}
+.legend div{display:flex;align-items:center;gap:7px;min-width:0}
+.legend svg{flex:none}
+.sw{flex:none;width:26px;height:0;border-top:4px solid;border-radius:2px}
+label.f{display:block;font-size:11.5px;color:var(--mute);font-weight:600;margin:0 0 3px}
+select,input[type=search]{width:100%;font:inherit;font-size:14px;padding:9px 10px;border:1.5px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);min-height:42px}
+select:focus,input:focus,button:focus-visible{outline:3px solid rgba(200,150,42,.55);outline-offset:1px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn{border:1.5px solid var(--teal);background:#fff;color:var(--teal-d);border-radius:9px;padding:9px 12px;font-weight:600;font-size:13.5px;min-height:42px}
+.btn.fill{background:var(--teal);color:#fff}
+.btn.sm{padding:6px 10px;min-height:34px;font-size:12.5px}
+.list{display:flex;flex-direction:column;gap:6px}
+.item{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 11px;border-left:5px solid var(--teal)}
+.item b{display:block;font-size:14px;line-height:1.25}
+.item span{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.item:hover{background:var(--wash)}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:20px;border:1.5px solid;white-space:nowrap}
+.pill.good{color:var(--good);border-color:var(--good)} .pill.warn{color:var(--warn);border-color:var(--warn);background:#fff7e8}
+.pill.bad{color:var(--bad);border-color:var(--bad);background:#fdeeee} .pill.unk{color:var(--unk);border-color:var(--unk)}
+.pill.sta{color:#a0185a;border-color:#a0185a} .pill.rta{color:var(--teal-d);border-color:var(--teal)} .pill.mm{color:#0a5f8a;border-color:#0a5f8a}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:13.5px;margin:8px 0}
+.kv dt{color:var(--mute)} .kv dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.gap{color:#8a5a00;background:#fff4dc;border:1px dashed #d8a640;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:600}
+.note{background:#fff7e8;border-left:4px solid var(--warn);border-radius:6px;padding:7px 10px;font-size:12.5px;margin:6px 0}
+.stops{list-style:none;margin:6px 0;padding:0;border-left:3px solid var(--teal);margin-left:8px}
+.stops li{position:relative;padding:5px 0 5px 16px;font-size:13.5px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.stops li:before{content:"";position:absolute;left:-7.5px;top:11px;width:10px;height:10px;border-radius:50%;background:#fff;border:2.5px solid var(--teal)}
+.stops li.p:before{border-style:double;border-width:4px;left:-8.5px;width:9px;height:9px}
+.stops li.e:before{border-style:dashed;border-color:var(--warn);border-radius:2px}
+.stops li.x:before{border-color:var(--bad);background:var(--bad);border-radius:0;width:8px;height:3px;top:14px}
+.stops a{font-size:12px;color:var(--teal-d);white-space:nowrap}
+.stops em{font-style:normal;font-size:11px;color:var(--mute);margin-left:5px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{text-align:left;padding:6px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;position:sticky;top:-12px;background:#fff}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+.bar{height:7px;background:var(--wash);border-radius:4px;overflow:hidden;margin-top:3px}
+.bar i{display:block;height:100%;background:var(--bad)}
+.back{border:0;background:none;color:var(--teal-d);font-weight:700;padding:4px 0 8px;font-size:13.5px}
+.sub{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:8px}
+.sub button{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:7px 12px;font-size:13px;font-weight:600;min-height:38px}
+.sub button[aria-pressed="true"]{border-color:var(--teal);background:var(--teal);color:#fff}
+#hint{position:absolute;z-index:940;left:50%;transform:translateX(-50%);top:104px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:22px;font-size:13px;font-weight:500;box-shadow:0 4px 16px rgba(0,0,0,.3);white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis;transition:opacity .5s}
+#load{position:absolute;inset:0;z-index:2000;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px}
+#load b{font-family:var(--f-display);font-size:20px;color:var(--teal-d)}
+.dl{font-size:11.5px;font-weight:700;color:#10222e;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 4px #fff,0 0 5px #fff;white-space:nowrap;text-align:center;pointer-events:none;letter-spacing:.02em}
+.dl.city{font-size:12.5px}
+.hubi{pointer-events:none}
+.strip{width:100%;height:auto;display:block;margin:4px 0}
+.credit{margin-top:18px;padding-top:10px;border-top:2px solid var(--gold);font-size:12.5px}
+.credit b{font-family:var(--f-display);font-size:14px;color:var(--teal-d)}
+@media (prefers-reduced-motion:reduce){#panel{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="map"></div>
+  <div id="top">
+    <h1><span id="t-title"></span><small id="t-sub"></small></h1>
+    <span class="chipmode" id="t-mode"></span>
+    <div class="seg" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-hi" aria-pressed="false">हिं</button></div>
+  </div>
+  <div id="hint"></div>
+  <div id="panel" class="s1">
+    <div id="handle" role="button" aria-label="Expand or collapse panel" tabindex="0"><i></i></div>
+    <div id="tabs" role="tablist"></div>
+    <div id="body"></div>
+  </div>
+  <div id="load"><b>Chhattisgarh Bus Network</b><span id="loadmsg">Loading routes and imagery…</span></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+'use strict';
+var D,B,TM,map,lang='en',INT=false;
+var S={dim:'type',f:{div:'',dist:'',rta:'',op:'',type:'',status:'',q:''},tab:'overview',an:'load',sel:null,selStop:null,gapT:1,gapMM:false,mm:false,more:60,pick:null};
+var EG=[],RL=[],RB=[],vis=[],layers={},hitStops=[];
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(n){return n==null?'':Number(n).toLocaleString('en-IN')}
+function hm(m){if(m==null)return'';var h=Math.floor(m/60),x=m%60;return(h<10?'0':'')+h+':'+(x<10?'0':'')+x}
+
+/* ---------- words ---------- */
+var W={
+title:['Chhattisgarh Bus Network','छत्तीसगढ़ बस नेटवर्क'],
+sub:['Regular permits: RTA and STA. Transport Department, Government of Chhattisgarh','नियमित परमिट: आरटीए एवं एसटीए। परिवहन विभाग, छत्तीसगढ़ शासन'],
+internal:['Internal','आंतरिक'],public:['Public','सार्वजनिक'],
+hint:['Tap any route or stop for details','विवरण के लिए किसी मार्ग या स्टॉप पर टैप करें'],
+overview:['Overview','सारांश'],routes:['Routes','मार्ग'],analysis:['Analysis','विश्लेषण'],about:['About','जानकारी'],
+n_routes:['Routes','मार्ग'],n_ops:['Operators','संचालक'],n_bus:['Buses','बसें'],n_km:['Route km','मार्ग किमी'],n_stops:['Villages and stops','गांव एवं स्टॉप'],n_dist:['Districts','जिले'],n_perm:['Permits','परमिट'],n_trips:['Trips a day','प्रतिदिन फेरे'],
+colour:['Colour routes by','मार्ग का रंग किस आधार पर'],
+d_type:['Permit type','परमिट प्रकार'],d_op:['Operator','संचालक'],d_rta:['RTA','आरटीए'],d_trips:['Trips a day','प्रतिदिन फेरे'],
+filters:['Filters','फ़िल्टर'],clear:['Clear filters','फ़िल्टर हटाएं'],
+f_div:['Division','संभाग'],f_dist:['District','जिला'],f_rta:['Issuing authority','जारीकर्ता प्राधिकार'],f_op:['Operator','संचालक'],f_type:['Permit type','परमिट प्रकार'],f_status:['Permit status','परमिट स्थिति'],
+f_q:['Search route, village, operator','मार्ग, गांव या संचालक खोजें'],all:['All','सभी'],
+t_rta:['Within state (RTA)','राज्य के भीतर (आरटीए)'],t_sta:['Interstate (STA)','अंतर्राज्यीय (एसटीए)'],t_mm:['MMGBY','एमएमजीबीवाई'],
+st_valid:['Valid','वैध'],st_expiring:['Expires within 90 days','90 दिन में समाप्त'],st_expired:['Expired','समाप्त'],st_unknown:['Validity not readable','वैधता अपठनीय'],
+legend:['Legend','संकेत'],lg_road:['Follows a mapped road','मानचित्रित सड़क के अनुसार'],lg_gap:['Straight connector, road not mapped','सीधी रेखा, सड़क मानचित्र में नहीं'],
+lg_v:['Stop: verified','स्टॉप: सत्यापित'],lg_p:['Stop: probable match','स्टॉप: संभावित मिलान'],lg_e:['Stop: estimated position','स्टॉप: अनुमानित स्थान'],
+lg_hub:['Hub','हब'],lg_start:['Start of selected route','चयनित मार्ग का आरंभ'],lg_end:['End of selected route','चयनित मार्ग का अंत'],lg_stand:['Bus stand: list not provided','बस स्टैंड: सूची उपलब्ध नहीं'],
+several:['Several operators','कई संचालक'],other:['Other operators','अन्य संचालक'],
+showing:['Showing','दिखाए गए'],of:['of','में से'],more:['Show more','और दिखाएं'],none:['No route matches these filters.','इन फ़िल्टर से कोई मार्ग नहीं मिला।'],
+permits:['permits','परमिट'],permit:['permit','परमिट'],operators:['operators','संचालक'],tripsday:['trips a day','फेरे प्रतिदिन'],via:['via','होकर'],
+back:['Back','वापस'],r_ops:['Operators','संचालक'],r_perm:['Permits','परमिट'],r_km:['Length on map','मानचित्र पर लंबाई'],r_trips:['Trips a day in timetable','समय-सारणी में प्रतिदिन फेरे'],r_first:['First and last departure','पहला एवं अंतिम प्रस्थान'],
+r_bus:['Buses','बसें'],r_fare:['Fare','किराया'],r_veh:['Fitness, insurance, tax, PUC','फिटनेस, बीमा, कर, पीयूसी'],r_val:['Permit validity','परमिट वैधता'],r_auth:['Issuing authority','जारीकर्ता प्राधिकार'],r_svc:['Service','सेवा'],r_dist:['Districts','जिले'],
+notgiven:['Not provided','उपलब्ध नहीं'],needvahan:['Not provided. Needs a VAHAN extract','उपलब्ध नहीं। वाहन पोर्टल से विवरण चाहिए'],
+deps:['Departures through the day','दिन भर के प्रस्थान'],stops:['Stops in order','क्रमवार स्टॉप'],sat:['Satellite','सैटेलाइट'],
+est:['estimated','अनुमानित'],prob:['probable','संभावित'],notloc:['not located','स्थान नहीं मिला'],
+otherstops:['Other stops served by some permits on this route','इस मार्ग के कुछ परमिटों के अन्य स्टॉप'],
+plist:['Permit list','परमिट सूची'],veh:['Vehicle','वाहन'],validto:['Valid to','वैध तिथि तक'],notes:['Data check notes','डेटा जांच टिप्पणी'],
+km_est:['includes straight connectors, so the figure is approximate','इसमें सीधी रेखाएं शामिल हैं, अतः आंकड़ा अनुमानित है'],
+stated:['Stated length','दर्ज लंबाई'],seats:['Seats','सीटें'],age:['Vehicle age','वाहन आयु'],yrs:['years','वर्ष'],
+s_routes:['Routes through this stop','इस स्टॉप से गुजरने वाले मार्ग'],s_grade:['Location','स्थान'],s_src:['Matched in','मिलान स्रोत'],s_var:['Spellings merged','मिलाई गई वर्तनियां'],
+s_mm:['MMGBY routes meeting here','यहां मिलने वाले एमएमजीबीवाई मार्ग'],
+here:['routes pass here','मार्ग यहां से गुजरते हैं'],choose:['Choose a route','मार्ग चुनें'],
+a_load:['Corridor load','कॉरिडोर भार'],a_gap:['Coverage gap','सेवा अंतर'],a_comp:['Compliance','अनुपालन'],a_mm:['MMGBY overlap','एमएमजीबीवाई मिलान'],a_inter:['Interstate','अंतर्राज्यीय'],
+load_h:['How many permits share each stretch of road','सड़क के प्रत्येक खंड पर कितने परमिट'],
+load_p:['Thick red stretches carry many permits. Thin yellow stretches depend on a single permit.','मोटे लाल खंडों पर बहुत परमिट हैं। पतले पीले खंड एक ही परमिट पर निर्भर हैं।'],
+load_c:['1 permit','1 परमिट','2 to 5','2 से 5','6 to 15','6 से 15','16 to 40','16 से 40','More than 40','40 से अधिक'],
+load_net:['Mapped network','मानचित्रित नेटवर्क'],load_single:['On a single permit','एक परमिट पर'],load_heavy:['More than 40 permits','40 से अधिक परमिट'],
+load_top:['Busiest routes by trips a day','प्रतिदिन फेरों के अनुसार व्यस्ततम मार्ग'],load_one:['Routes with one permit','एक परमिट वाले मार्ग'],
+gap_h:['Habitations with no bus stop within 5 km','5 किमी के भीतर बस स्टॉप रहित बसाहटें'],
+gap_p:['Each dot is a PMGSY habitation above the chosen population with no located stop of the regular network within 5 km in a straight line. Stops that could not be located are not counted, so the gap is an upper estimate.','प्रत्येक बिंदु चयनित जनसंख्या से अधिक की पीएमजीएसवाई बसाहट है जिसके 5 किमी सीधी दूरी में नियमित नेटवर्क का कोई चिह्नित स्टॉप नहीं है। जिन स्टॉप का स्थान नहीं मिला वे गिने नहीं गए, अतः यह अंतर ऊपरी अनुमान है।'],
+gap_thr:['Population at least','न्यूनतम जनसंख्या'],gap_mm:['Count MMGBY stops as service','एमएमजीबीवाई स्टॉप को सेवा मानें'],
+gap_hab:['Habitations','बसाहटें'],gap_un:['No stop in 5 km','5 किमी में स्टॉप नहीं'],gap_share:['Share','हिस्सा'],
+comp_h:['Permit validity as on 1 December 2026','1 दिसंबर 2026 की स्थिति में परमिट वैधता'],
+comp_p:['Worked out from the validity dates written in the division files (December 2025) and the STA list. Renewals issued after those files were made are not reflected. Confirm with the RTA before acting.','संभागीय फ़ाइलों (दिसंबर 2025) एवं एसटीए सूची में दर्ज वैधता तिथियों से निकाला गया। फ़ाइल बनने के बाद हुए नवीनीकरण शामिल नहीं हैं। कार्रवाई से पूर्व आरटीए से पुष्टि करें।'],
+comp_exp:['Permits expiring within 90 days','90 दिन में समाप्त होने वाले परमिट'],comp_expd:['Expired permits, latest first','समाप्त परमिट, नवीनतम पहले'],
+comp_dbl:['Vehicles that appear on more than one permit','एक से अधिक परमिट पर दर्ज वाहन'],comp_ddbl:['On the department double permit list (31-07-2025)','विभाग की डबल परमिट सूची में (31-07-2025)'],
+comp_missing:['Not in the files given','दी गई फ़ाइलों में नहीं'],comp_miss_list:['Fitness, insurance, road tax and PUC status of vehicles. Fare by route. Bus stand list. VLTD / AIS-140 GPS traces. Route length for RTA permits. Contract carriage permits.','वाहनों की फिटनेस, बीमा, पथ कर एवं पीयूसी स्थिति। मार्गवार किराया। बस स्टैंड सूची। वीएलटीडी / एआईएस-140 जीपीएस ट्रेस। आरटीए परमिटों की मार्ग लंबाई। ठेका गाड़ी परमिट।'],
+comp_chk:['Data check notes, by kind','डेटा जांच टिप्पणियां, प्रकार अनुसार'],comp_unl:['Stop names not located','जिन स्टॉप नामों का स्थान नहीं मिला'],comp_unl_p:['A sheet for RTOs to fill in is delivered with this dashboard.','आरटीओ द्वारा भरने हेतु शीट इस डैशबोर्ड के साथ दी गई है।'],
+mm_h:['Where the two networks meet','दोनों नेटवर्क कहां मिलते हैं'],
+mm_p:['The blue lines are the 118 MMGBY routes from the department list of selected routes for Bastar and Sarguja. A meeting point is a regular network stop within 1 km of an MMGBY stop.','नीली रेखाएं बस्तर एवं सरगुजा हेतु चयनित मार्गों की विभागीय सूची के 118 एमएमजीबीवाई मार्ग हैं। मिलन बिंदु वह नियमित स्टॉप है जो किसी एमएमजीबीवाई स्टॉप से 1 किमी के भीतर है।'],
+mm_show:['Show MMGBY routes on the map','मानचित्र पर एमएमजीबीवाई मार्ग दिखाएं'],mm_r:['MMGBY route lines','एमएमजीबीवाई मार्ग रेखाएं'],mm_m:['Meeting points','मिलन बिंदु'],mm_t:['MMGBY routes that meet the regular network','नियमित नेटवर्क से मिलने वाले एमएमजीबीवाई मार्ग'],
+mm_list:['Meeting points with most regular routes','सर्वाधिक नियमित मार्गों वाले मिलन बिंदु'],mm_reg:['Permits in the MMGBY survey sheets','एमएमजीबीवाई सर्वे शीट के परमिट'],
+in_h:['Interstate permits','अंतर्राज्यीय परमिट'],in_p:['Issued permits are from the STA list. Sanctioned and vacant figures are from the STA statement dated 31-07-2025, converted from the Kruti Dev font.','जारी परमिट एसटीए सूची से हैं। स्वीकृत एवं रिक्त आंकड़े एसटीए विवरण दिनांक 31-07-2025 से, कृतिदेव फ़ॉन्ट से रूपांतरित।'],
+in_state:['State','राज्य'],in_sanc:['Sanctioned','स्वीकृत'],in_iss:['Issued','जारी'],in_vac:['Vacant','रिक्त'],in_list:['In STA list','एसटीए सूची में'],in_cs:['Countersigned for other states','अन्य राज्यों हेतु प्रतिहस्ताक्षरित'],in_routes:['Routes with most vacancies','सर्वाधिक रिक्ति वाले मार्ग'],
+about_h:['About this map','इस मानचित्र के बारे में'],
+loading:['Loading routes and imagery…','मार्ग एवं चित्र लोड हो रहे हैं…'],
+credit1:['Prepared by','तैयारकर्ता'],credit2:['CM Fellow, Transport Department, Government of Chhattisgarh','सीएम फ़ेलो, परिवहन विभाग, छत्तीसगढ़ शासन'],
+attr:['Imagery: Sentinel-2 cloudless 2024 by EOX, contains modified Copernicus Sentinel data. Roads: OpenStreetMap contributors','चित्र: Sentinel-2 cloudless 2024, EOX, संशोधित Copernicus Sentinel डेटा सहित। सड़कें: OpenStreetMap योगदानकर्ता']
+};
+function T(k,i){var w=W[k];if(!w)return k;if(i!=null)return w[i*2+(lang==='hi'?1:0)];return w[lang==='hi'?1:0]}
+var RTAN={Raipur:['Raipur RTA','रायपुर आरटीए'],Durg:['Durg RTA','दुर्ग आरटीए'],Bilaspur:['Bilaspur RTA','बिलासपुर आरटीए'],Sarguja:['Ambikapur RTA','अंबिकापुर आरटीए'],Bastar:['Jagdalpur RTA','जगदलपुर आरटीए'],STA:['STA','एसटीए']};
+var DIVN={Raipur:'रायपुर',Durg:'दुर्ग',Bilaspur:'बिलासपुर',Sarguja:'सरगुजा',Bastar:'बस्तर'};
+function rtaN(r){return RTAN[r]?RTAN[r][lang==='hi'?1:0]:r}
+function divN(d){return lang==='hi'?DIVN[d]:d}
+function distN(i){var d=D.dist[i];return lang==='hi'?d.hi:d.full}
+function nn(i){var n=D.nodes[i];return lang==='hi'&&n[1]?n[1]:n[0]}
+function rname(r){var s=nn(r.o)+' – '+nn(r.d);if(r.via&&r.via.length)s+=' ('+T('via')+' '+r.via.map(nn).join(', ')+')';return s}
+function opN(i){return i==null?'—':D.ops[i]}
+
+/* ---------- geometry ---------- */
+function dec(s){var o=[],i=0,la=0,lo=0,n=s.length;while(i<n){for(var k=0;k<2;k++){var sh=0,r=0,b;do{b=s.charCodeAt(i++)-63;r|=(b&31)<<sh;sh+=5}while(b>=32);var d=(r&1)?~(r>>1):(r>>1);if(k)lo+=d;else la+=d}o.push([la/1e5,lo/1e5])}return o}
+function routeParts(r){var road=[],gap=[];for(var i=0;i<r.e.length;i++){var e=r.e[i],id=e>=0?e:-e-1,g=EG[id];(D.edges[id][1]?road:gap).push(e>=0?g:g.slice().reverse())}return[road,gap]}
+function bboxOf(parts){var a=90,b=180,c=-90,d=-180;parts.forEach(function(p){p.forEach(function(q){if(q[0]<a)a=q[0];if(q[0]>c)c=q[0];if(q[1]<b)b=q[1];if(q[1]>d)d=q[1]})});return[a,b,c,d]}
+
+/* ---------- imagery ---------- */
+var imgCache=new Map();
+function hasTile(z,x,y){var m=TM[z];if(!m)return false;var h=m[(x>>3)+'_'+(y>>3)];if(!h)return false;var b=(y&7)*8+(x&7);var v=b>=32?parseInt(h.slice(0,8),16):parseInt(h.slice(8),16);return((v>>>(b&31))&1)===1}
+function mosaic(z,X,Y){var k=z+'_'+X+'_'+Y,p=imgCache.get(k);if(p){imgCache.delete(k);imgCache.set(k,p);return p}
+  p=new Promise(function(res,rej){var im=new Image();im.onload=function(){res(im)};im.onerror=rej;im.src='t/'+k+'.jpg'});
+  imgCache.set(k,p);if(imgCache.size>10){var f=imgCache.keys().next().value;imgCache.delete(f)}return p}
+var Sat=L.GridLayer.extend({createTile:function(c,done){
+  var el=L.DomUtil.create('canvas','leaflet-tile');el.width=el.height=256;var z=c.z,x=c.x,y=c.y,sz=z,sx=x,sy=y;
+  while(sz>=5&&!hasTile(sz,sx,sy)){sz--;sx>>=1;sy>>=1}
+  if(sz<5){setTimeout(function(){done(null,el)},0);return el}
+  var k=z-sz,sc=1<<k,s=256/sc,px=(x-(sx<<k))*s,py=(y-(sy<<k))*s;
+  mosaic(sz,sx>>3,sy>>3).then(function(im){var g=el.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(im,(sx&7)*256+px,(sy&7)*256+py,s,s,0,0,256,256);done(null,el)}).catch(function(){done(null,el)});
+  return el}});
+
+/* ---------- colours ---------- */
+var C_TYPE={RTA:'#ffd633',STA:'#ff5fa2'},C_MM='#39c6ff';
+var C_RTA={Raipur:'#ffd633',Durg:'#ff8a3d',Bilaspur:'#7ee06b',Sarguja:'#4fd3ff',Bastar:'#ff7ad1',STA:'#ffffff'};
+var C_TR=['#fff2a8','#ffd633','#ff9f1c','#f25c2a','#c1121f'],TR_B=[2,6,14,30];
+var C_OP=['#ffd633','#4fd3ff','#7ee06b','#ff7ad1','#ff8a3d','#b79cff','#3fe0c5','#ff5f5f'],C_SEV='#ffffff',C_OTH='#b9c2c9';
+var C_LOAD=['#fff2a8','#ffd633','#ff9f1c','#f25c2a','#c1121f'];
+var topOps=[];
+function trClass(t){for(var i=0;i<TR_B.length;i++)if(t<=TR_B[i])return i;return 4}
+function colourOf(r,v){
+  if(S.dim==='type')return C_TYPE[r.c];
+  if(S.dim==='rta')return C_RTA[v.rta]||'#fff';
+  if(S.dim==='trips')return C_TR[trClass(v.tr)];
+  if(v.ops>1)return C_SEV;var i=topOps.indexOf(v.top);return i>=0?C_OP[i]:C_OTH}
+function zf(){var z=map.getZoom();return z<=6?0.45:z<=7?0.6:z<=8?0.8:1}
+function widthOf(v){return Math.round([1.6,2.2,3,3.8,4.8][trClass(v.tr)]*zf()*10)/10}
+
+/* ---------- filtering ---------- */
+var P_CLS=0,P_NO=1,P_VEH=2,P_OP=3,P_SVC=4,P_VF=5,P_VT=6,P_ST=7,P_RTA=8,P_TR=9,P_RT=10,P_NOTES=11,P_SEATS=12,P_AGE=13,P_STATE=14,P_KM=15,P_NAME=16,P_DBL=17,P_DDBL=18,P_MM=19;
+function qmatch(r,q){if(!q)return true;if(r._s==null){var a=[D.nodes[r.o][0],D.nodes[r.d][0]];r.s.concat(r.m||[]).forEach(function(i){var n=D.nodes[i];a.push(n[0]);if(n[1])a.push(n[1]);if(n[11])a=a.concat(n[11])});r.p.forEach(function(pi){var p=D.perm[pi];if(p[P_OP]!=null)a.push(D.ops[p[P_OP]]);if(p[P_NO])a.push(p[P_NO]);(p[P_VEH]||[]).forEach(function(v){if(typeof v==='string')a.push(v)})});(r.xn||[]).forEach(function(x){a.push(x)});r._s=a.join('|').toLowerCase()}
+  return r._s.indexOf(q)>=0}
+function applyFilter(){
+  var f=S.f,q=f.q.trim().toLowerCase(),out=[];
+  var dset=null;if(f.dist!=='')dset=[+f.dist];else if(f.div)dset=D.dist.map(function(d,i){return d.dv===f.div?i:-1}).filter(function(i){return i>=0});
+  D.routes.forEach(function(r,ri){
+    if(f.type&&r.c!==f.type)return;
+    if(dset&&!r.ds.some(function(d){return dset.indexOf(d)>=0}))return;
+    if(!qmatch(r,q))return;
+    var ps=[],tr=0,ops={},rt={},veh={};
+    for(var i=0;i<r.p.length;i++){var p=D.perm[r.p[i]];
+      if(f.rta&&p[P_RTA]!==f.rta)continue;if(f.op!==''&&p[P_OP]!==+f.op)continue;if(f.status&&p[P_ST]!==f.status)continue;
+      ps.push(r.p[i]);tr+=r.pt[i];if(p[P_OP]!=null)ops[p[P_OP]]=(ops[p[P_OP]]||0)+1;rt[p[P_RTA]]=(rt[p[P_RTA]]||0)+1;(p[P_VEH]||[]).forEach(function(v){veh[v]=1})}
+    if(!ps.length)return;
+    var ok=Object.keys(ops),top=null,mx=0;ok.forEach(function(o){if(ops[o]>mx){mx=ops[o];top=+o}});
+    var rk=Object.keys(rt),rta=rk[0];rk.forEach(function(x){if(rt[x]>rt[rta])rta=x});
+    out.push({ri:ri,r:r,ps:ps,tr:tr,ops:ok.length,top:top,rta:rta,veh:veh});
+  });
+  out.sort(function(a,b){return b.tr-a.tr||b.ps.length-a.ps.length});
+  vis=out;S.more=60;
+  var oc={};vis.forEach(function(v){v.ps.forEach(function(pi){var o=D.perm[pi][P_OP];if(o!=null)oc[o]=(oc[o]||0)+1})});
+  topOps=Object.keys(oc).sort(function(a,b){return oc[b]-oc[a]}).slice(0,8).map(Number);
+  S.stats=stats();
+}
+function stats(){var ops={},veh={},st={},ds={},pm={},km=0,tr=0;
+  vis.forEach(function(v){km+=v.r.km;tr+=v.tr;v.ps.forEach(function(pi){pm[pi]=1;var o=D.perm[pi][P_OP];if(o!=null)ops[o]=1});for(var k in v.veh)veh[k]=1;v.r.s.forEach(function(i){st[i]=1});(v.r.m||[]).forEach(function(i){st[i]=1});v.r.ds.forEach(function(d){ds[d]=1})});
+  var c=function(o){return Object.keys(o).length};return{routes:vis.length,ops:c(ops),veh:c(veh),km:Math.round(km),stops:c(st),ds:c(ds),perm:c(pm),tr:tr}}
+
+/* ---------- map drawing ---------- */
+var canvas;
+function clearL(k){if(layers[k]){map.removeLayer(layers[k]);layers[k]=null}}
+function drawRoutes(){
+  clearL('routes');clearL('load');clearL('gap');
+  if(S.tab==='analysis'&&S.an==='load'&&S.sel==null){drawLoad();drawStops();return}
+  if(S.tab==='analysis'&&S.an==='gap')drawGap();
+  var g=L.layerGroup(),groups={},casing=[];
+  for(var i=vis.length-1;i>=0;i--){var v=vis[i],pr=RL[v.ri],col=colourOf(v.r,v),w=widthOf(v);
+    var k1=col+'|'+w+'|0',k2=col+'|'+w+'|1';
+    if(pr[0].length){(groups[k1]=groups[k1]||[]).push.apply(groups[k1],pr[0]);casing.push.apply(casing,pr[0])}
+    if(pr[1].length){(groups[k2]=groups[k2]||[]).push.apply(groups[k2],pr[1])}}
+  var dim=S.sel!=null?0.28:(S.tab==='analysis'&&S.an==='gap')?0.45:1;
+  if(casing.length&&map.getZoom()>=8)L.polyline(casing,{renderer:canvas,interactive:false,color:'#0c1a24',weight:4.6,opacity:.42*dim,smoothFactor:1.5}).addTo(g);
+  Object.keys(groups).sort(function(a,b){return a.split('|')[1]-b.split('|')[1]}).forEach(function(k){var p=k.split('|');
+    L.polyline(groups[k],{renderer:canvas,interactive:false,color:p[0],weight:+p[1],opacity:.95*dim,dashArray:p[2]==='1'?'3 7':null,smoothFactor:1.2}).addTo(g)});
+  layers.routes=g.addTo(map);drawStops();
+}
+function drawLoad(){var g=L.layerGroup(),groups=[[],[],[],[],[]],gaps=[];
+  D.load.forEach(function(l){if(!l._g)l._g=dec(l[0]);var c=l[1]<=1?0:l[1]<=5?1:l[1]<=15?2:l[1]<=40?3:4;if(l[3])groups[c].push(l._g);else gaps.push(l._g)});
+  var all=[];groups.forEach(function(x){all.push.apply(all,x)});
+  L.polyline(all,{renderer:canvas,interactive:false,color:'#0c1a24',weight:7,opacity:.45}).addTo(g);
+  if(gaps.length)L.polyline(gaps,{renderer:canvas,interactive:false,color:'#ffffff',weight:1.5,opacity:.8,dashArray:'3 7'}).addTo(g);
+  groups.forEach(function(x,i){if(x.length)L.polyline(x,{renderer:canvas,interactive:false,color:C_LOAD[i],weight:[1.6,2.4,3.4,4.6,6][i],opacity:.97}).addTo(g)});
+  layers.load=g.addTo(map)}
+function drawGap(){var g=L.layerGroup(),t=D.meta.thr[S.gapT];
+  D.gpts.forEach(function(p){if(p[2]<t)return;if(S.gapMM&&p[4])return;if(S.f.dist!==''&&p[5]!==+S.f.dist)return;if(S.f.div&&D.dist[p[5]].dv!==S.f.div)return;
+    L.circleMarker([p[0],p[1]],{renderer:canvas,interactive:false,radius:p[2]>=2000?5:p[2]>=1000?4:3,color:'#5c0a0a',weight:1,fillColor:'#ff4d3d',fillOpacity:.9}).addTo(g)});
+  layers.gap=g.addTo(map)}
+function drawStops(){clearL('stops');hitStops=[];var z=map.getZoom(),g=L.layerGroup(),used={};
+  vis.forEach(function(v){v.r.s.forEach(function(i){used[i]=1});(v.r.m||[]).forEach(function(i){used[i]=1})});
+  var bb=map.getBounds().pad(0.15);
+  D.nodes.forEach(function(n,i){if(!used[i])return;var hub=n[8];
+    if(!hub&&z<10)return;if(!bb.contains([n[2],n[3]]))return;hitStops.push(i);
+    if(hub)return;
+    var st=n[4]==='v'?{radius:3.6,color:'#0c1a24',weight:1.5,fillColor:'#ffffff',fillOpacity:1}:n[4]==='p'?{radius:4.2,color:'#ffffff',weight:2,fillColor:'#0c1a24',fillOpacity:1}:{radius:3.6,color:'#ffb000',weight:1.8,fillColor:'#ffffff',fillOpacity:.15,dashArray:'2 3'};
+    st.renderer=canvas;st.interactive=false;L.circleMarker([n[2],n[3]],st).addTo(g)});
+  layers.stops=g.addTo(map)}
+function hubIcon(n,lab){var s='<svg width="18" height="18" viewBox="0 0 18 18"><rect x="3.6" y="3.6" width="10.8" height="10.8" transform="rotate(45 9 9)" fill="#c8962a" stroke="#fff" stroke-width="2"/></svg>';
+  return L.divIcon({className:'hubi',html:s+(lab?'<div class="dl city" style="position:absolute;left:20px;top:0">'+esc(lab)+'</div>':''),iconSize:[18,18],iconAnchor:[9,9]})}
+function drawHubs(){clearL('hubs');var g=L.layerGroup(),z=map.getZoom();
+  var hubs=[];D.nodes.forEach(function(n,i){if(n[8])hubs.push(i)});hubs.sort(function(a,b){return D.nodes[b][7]-D.nodes[a][7]});
+  var placed=[];
+  hubs.forEach(function(i,k){var n=D.nodes[i],lab=null,pt=map.latLngToContainerPoint([n[2],n[3]]);
+    if(z>=7||k<8){var ok=true;for(var q=0;q<placed.length;q++){if(Math.abs(placed[q].y-pt.y)<16&&pt.x-placed[q].x<110&&pt.x-placed[q].x>-110){ok=false;break}}if(ok){lab=nn(i);placed.push(pt)}}
+    L.marker([n[2],n[3]],{icon:hubIcon(n,lab),interactive:false,keyboard:false}).addTo(g)});
+  layers.hubs=g.addTo(map)}
+function drawDistricts(){clearL('dist');clearL('dlab');var g=L.layerGroup(),lg=L.layerGroup();
+  B.districts.forEach(function(d,i){L.polygon(d.r,{renderer:canvas,interactive:false,color:'#ffffff',weight:1.3,opacity:.85,fill:false,dashArray:'4 4'}).addTo(g);
+    L.marker(d.ll,{interactive:false,keyboard:false,icon:L.divIcon({className:'dl',html:'<div style="transform:translate(-50%,-50%);position:absolute">'+esc(lang==='hi'?d.hi:d.en)+'</div>',iconSize:[0,0]})}).addTo(lg)});
+  L.polygon(B.state,{renderer:canvas,interactive:false,color:'#0c1a24',weight:5,opacity:.55,fill:false}).addTo(g);
+  L.polygon(B.state,{renderer:canvas,interactive:false,color:'#ffffff',weight:2.4,opacity:1,fill:false}).addTo(g);
+  var world=[[40,60],[40,100],[5,100],[5,60]];
+  L.polygon([world].concat(B.state),{renderer:canvas,interactive:false,stroke:false,fillColor:'#ffffff',fillOpacity:.62,fillRule:'evenodd'}).addTo(g);
+  layers.dist=g.addTo(map);layers.dlab=lg;toggleLabels()}
+function toggleLabels(){var z=map.getZoom(),on=z>=7&&z<=10;if(!layers.dlab)return;if(on&&!map.hasLayer(layers.dlab))layers.dlab.addTo(map);if(!on&&map.hasLayer(layers.dlab))map.removeLayer(layers.dlab)}
+function drawMM(){clearL('mm');if(!S.mm)return;var g=L.layerGroup(),road=[],gap=[];
+  D.mm.forEach(function(r){r.sg.forEach(function(s){if(!s._g)s._g=dec(s[0]);(s[1]?road:gap).push(s._g)})});
+  L.polyline(road.concat(gap),{renderer:canvas,interactive:false,color:'#04283a',weight:5.5,opacity:.55}).addTo(g);
+  L.polyline(road,{renderer:canvas,interactive:false,color:C_MM,weight:2.6,opacity:1}).addTo(g);
+  if(gap.length)L.polyline(gap,{renderer:canvas,interactive:false,color:C_MM,weight:2.2,opacity:1,dashArray:'3 7'}).addTo(g);
+  D.nodes.forEach(function(n){if(n[12]&&n[12].length&&n[6]>0)L.circleMarker([n[2],n[3]],{renderer:canvas,interactive:false,radius:6.5,color:'#04283a',weight:2,fillColor:C_MM,fillOpacity:1}).addTo(g)});
+  layers.mm=g.addTo(map)}
+function tri(c){return'<svg width="22" height="22" viewBox="0 0 22 22"><path d="M11 2 L20 19 L2 19 Z" fill="'+c+'" stroke="#fff" stroke-width="2.2"/></svg>'}
+function sq(c){return'<svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" fill="'+c+'" stroke="#fff" stroke-width="2.2"/></svg>'}
+function drawSel(){clearL('sel');if(S.sel==null)return;var r=D.routes[S.sel],pr=RL[S.sel],g=L.layerGroup(),all=pr[0].concat(pr[1]);
+  L.polyline(all,{renderer:canvas,interactive:false,color:'#04121a',weight:11,opacity:.55}).addTo(g);
+  L.polyline(all,{renderer:canvas,interactive:false,color:'#ffffff',weight:6.5,opacity:1}).addTo(g);
+  if(pr[0].length)L.polyline(pr[0],{renderer:canvas,interactive:false,color:'#0b6e6e',weight:3.4,opacity:1}).addTo(g);
+  if(pr[1].length)L.polyline(pr[1],{renderer:canvas,interactive:false,color:'#0b6e6e',weight:3,opacity:1,dashArray:'3 7'}).addTo(g);
+  r.s.forEach(function(i){var n=D.nodes[i];L.circleMarker([n[2],n[3]],{renderer:canvas,interactive:false,radius:5,color:'#04121a',weight:2,fillColor:n[4]==='e'?'#ffb000':'#ffffff',fillOpacity:1}).addTo(g)});
+  var o=D.nodes[r.o],d=D.nodes[r.d];
+  L.marker([o[2],o[3]],{interactive:false,icon:L.divIcon({className:'hubi',html:tri('#1f8a4c')+'<div class="dl city" style="position:absolute;left:24px;top:2px">'+esc(nn(r.o))+'</div>',iconSize:[22,22],iconAnchor:[11,12]})}).addTo(g);
+  L.marker([d[2],d[3]],{interactive:false,icon:L.divIcon({className:'hubi',html:sq('#c0392b')+'<div class="dl city" style="position:absolute;left:24px;top:2px">'+esc(nn(r.d))+'</div>',iconSize:[20,20],iconAnchor:[10,10]})}).addTo(g);
+  layers.sel=g.addTo(map)}
+function fitRoute(ri){var b=RB[ri],mob=window.innerWidth<820;if(mob)setSheet(1);
+  map.fitBounds([[b[0],b[1]],[b[2],b[3]]],{paddingTopLeft:[30,70],paddingBottomRight:mob?[30,Math.round(window.innerHeight*0.48)]:[440,30],maxZoom:12})}
+
+/* ---------- hit testing ---------- */
+function segDist(p,a,b,k){var x=(p[1]-a[1])*k,y=p[0]-a[0],dx=(b[1]-a[1])*k,dy=b[0]-a[0],L2=dx*dx+dy*dy,t=L2?Math.max(0,Math.min(1,(x*dx+y*dy)/L2)):0;var ex=x-t*dx,ey=y-t*dy;return ex*ex+ey*ey}
+function onClick(e){var p=[e.latlng.lat,e.latlng.lng],z=map.getZoom(),k=Math.cos(p[0]*Math.PI/180);
+  var degPerPx=360/(256*Math.pow(2,z))*k,tol=14*degPerPx,t2=tol*tol;
+  var best=null,bd=1e9;hitStops.forEach(function(i){var n=D.nodes[i],dx=(n[3]-p[1])*k,dy=n[2]-p[0],d=dx*dx+dy*dy;if(d<bd){bd=d;best=i}});
+  if(best!=null&&bd<t2*1.3){openStop(best);return}
+  
+  var hits=[];vis.forEach(function(v){var b=RB[v.ri];if(p[0]<b[0]-tol||p[0]>b[2]+tol||p[1]<b[1]-tol/k||p[1]>b[3]+tol/k)return;var pr=RL[v.ri],m=1e9;
+    for(var a=0;a<2&&m>t2;a++)for(var i=0;i<pr[a].length&&m>t2;i++){var g=pr[a][i];for(var j=1;j<g.length;j++){var d=segDist(p,g[j-1],g[j],k);if(d<m){m=d;if(m<=t2)break}}}
+    if(m<=t2)hits.push(v)});
+  if(!hits.length)return;
+  if(hits.length===1){openRoute(hits[0].ri);return}
+  S.pick={ll:p,list:hits.map(function(v){return v.ri})};S.sel=null;S.selStop=null;drawSel();S.tab='routes';render();setSheet(1)}
+
+/* ---------- panel ---------- */
+function setSheet(n){var p=$('panel');p.className='s'+n;S.sheet=n}
+function tile(v,l){return'<div class="tile"><b>'+v+'</b><span>'+esc(l)+'</span></div>'}
+function opt(v,l,cur){return'<option value="'+esc(v)+'"'+(String(cur)===String(v)?' selected':'')+'>'+esc(l)+'</option>'}
+function line(c,dash,w){return'<svg width="30" height="10"><line x1="1" y1="5" x2="29" y2="5" stroke="#0c1a24" stroke-width="'+((w||3)+2.5)+'" stroke-linecap="round" opacity=".55"/><line x1="1" y1="5" x2="29" y2="5" stroke="'+c+'" stroke-width="'+(w||3)+'" stroke-linecap="round"'+(dash?' stroke-dasharray="2 5"':'')+'/></svg>'}
+function dot(kind){if(kind==='v')return'<svg width="16" height="16"><circle cx="8" cy="8" r="4.5" fill="#fff" stroke="#0c1a24" stroke-width="2"/></svg>';
+  if(kind==='p')return'<svg width="16" height="16"><circle cx="8" cy="8" r="5.5" fill="#0c1a24" stroke="#fff" stroke-width="2.4"/><circle cx="8" cy="8" r="7" fill="none" stroke="#0c1a24" stroke-width="1"/></svg>';
+  return'<svg width="16" height="16"><circle cx="8" cy="8" r="5" fill="#fff6dc" stroke="#ffb000" stroke-width="2" stroke-dasharray="2 2"/></svg>'}
+function legendHTML(){var h='<div class="legend">';
+  if(S.dim==='type'){h+='<div>'+line(C_TYPE.RTA)+T('t_rta')+'</div><div>'+line(C_TYPE.STA)+T('t_sta')+'</div>'}
+  else if(S.dim==='rta'){['Raipur','Durg','Bilaspur','Sarguja','Bastar','STA'].forEach(function(k){h+='<div>'+line(C_RTA[k])+esc(rtaN(k))+'</div>'})}
+  else if(S.dim==='trips'){var lab=['1–2','3–6','7–14','15–30','31+'];lab.forEach(function(l,i){h+='<div>'+line(C_TR[i],0,[1.6,2.2,3,3.8,4.8][i])+l+'</div>'})}
+  else{topOps.forEach(function(o,i){h+='<div title="'+esc(D.ops[o])+'">'+line(C_OP[i])+'<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(D.ops[o])+'</span></div>'});h+='<div>'+line(C_SEV)+T('several')+'</div><div>'+line(C_OTH)+T('other')+'</div>'}
+  h+='<div>'+line('#ffd633',1)+T('lg_gap')+'</div>';
+  h+='<div><svg width="16" height="16"><rect x="3.5" y="3.5" width="9" height="9" transform="rotate(45 8 8)" fill="#c8962a" stroke="#0c1a24" stroke-width="1.2"/></svg>'+T('lg_hub')+'</div>';
+  h+='<div><svg width="16" height="16"><path d="M8 2 L14.5 14 L1.5 14 Z" fill="#1f8a4c" stroke="#0c1a24" stroke-width="1"/></svg>'+T('lg_start')+'</div>';
+  h+='<div><svg width="16" height="16"><rect x="3" y="3" width="10" height="10" fill="#c0392b" stroke="#0c1a24" stroke-width="1"/></svg>'+T('lg_end')+'</div>';
+  h+='<div>'+dot('v')+T('lg_v')+'</div><div>'+dot('p')+T('lg_p')+'</div><div>'+dot('e')+T('lg_e')+'</div>';
+  h+='<div><span class="gap">'+T('lg_stand')+'</span></div></div>';return h}
+function tilesHTML(){var s=S.stats;return'<div class="tiles">'+tile(fmt(s.routes),T('n_routes'))+tile(fmt(s.ops),T('n_ops'))+tile(fmt(s.veh),T('n_bus'))+tile(fmt(s.km),T('n_km'))+tile(fmt(s.stops),T('n_stops'))+tile(fmt(s.ds),T('n_dist'))+'</div>'}
+function filtersHTML(){var f=S.f,h='<div class="fgrid">';
+  h+='<div><label class="f" for="f-div">'+T('f_div')+'</label><select id="f-div">'+opt('',T('all'),f.div)+['Raipur','Durg','Bilaspur','Sarguja','Bastar'].map(function(d){return opt(d,divN(d),f.div)}).join('')+'</select></div>';
+  var ds=D.dist.map(function(d,i){return[i,distN(i),d.dv]}).filter(function(d){return!f.div||d[2]===f.div}).sort(function(a,b){return a[1].localeCompare(b[1])});
+  h+='<div><label class="f" for="f-dist">'+T('f_dist')+'</label><select id="f-dist">'+opt('',T('all'),f.dist)+ds.map(function(d){return opt(d[0],d[1],f.dist)}).join('')+'</select></div>';
+  h+='<div><label class="f" for="f-rta">'+T('f_rta')+'</label><select id="f-rta">'+opt('',T('all'),f.rta)+['Raipur','Durg','Bilaspur','Sarguja','Bastar','STA'].map(function(d){return opt(d,rtaN(d),f.rta)}).join('')+'</select></div>';
+  h+='<div><label class="f" for="f-type">'+T('f_type')+'</label><select id="f-type">'+opt('',T('all'),f.type)+opt('RTA',T('t_rta'),f.type)+opt('STA',T('t_sta'),f.type)+'</select></div>';
+  h+='<div style="grid-column:1/-1"><label class="f" for="f-op">'+T('f_op')+'</label><select id="f-op">'+opt('',T('all'),f.op)+OPSEL+'</select></div>';
+  if(INT)h+='<div style="grid-column:1/-1"><label class="f" for="f-status">'+T('f_status')+'</label><select id="f-status">'+opt('',T('all'),f.status)+['valid','expiring','expired','unknown'].map(function(s){return opt(s,T('st_'+s),f.status)}).join('')+'</select></div>';
+  h+='</div>';
+  var on=f.div||f.dist!==''||f.rta||f.op!==''||f.type||f.status||f.q;if(on)h+='<p><button class="btn sm" id="f-clear">'+T('clear')+'</button></p>';return h}
+var OPSEL='';
+function searchHTML(){return'<input type="search" id="f-q" placeholder="'+esc(T('f_q'))+'" value="'+esc(S.f.q)+'" autocomplete="off">'}
+function itemHTML(v){var r=v.r,sub=fmt(v.ps.length)+' '+T(v.ps.length===1?'permit':'permits')+' · '+(r.c==='RTA'?fmt(v.tr)+' '+T('tripsday'):T('t_sta'))+' · '+fmt(Math.round(r.km))+' km';
+  return'<button class="item" data-r="'+v.ri+'" style="border-left-color:'+colourOf(r,v)+'"><b>'+esc(rname(r))+'</b><span>'+esc(sub)+(v.ops===1&&v.top!=null?' · '+esc(D.ops[v.top]):' · '+v.ops+' '+T('operators'))+'</span></button>'}
+function render(){
+  $('t-title').textContent=T('title');$('t-sub').textContent=T('sub');$('t-mode').textContent=T(INT?'internal':'public');
+  document.documentElement.lang=lang;$('l-en').setAttribute('aria-pressed',lang==='en');$('l-hi').setAttribute('aria-pressed',lang==='hi');
+  $('tabs').innerHTML=['overview','routes','analysis','about'].map(function(t){return'<button role="tab" data-tab="'+t+'" aria-selected="'+(S.tab===t)+'">'+T(t)+'</button>'}).join('');
+  var h='';
+  if(S.sel!=null)h=routeHTML(S.sel);
+  else if(S.selStop!=null)h=stopHTML(S.selStop);
+  else if(S.tab==='overview'){h=tilesHTML()+'<h3>'+T('colour')+'</h3><div class="dim">'+['type','op','rta','trips'].map(function(d){return'<button data-dim="'+d+'" aria-pressed="'+(S.dim===d)+'">'+T('d_'+d)+'</button>'}).join('')+'</div>'+legendHTML()+'<h3>'+T('filters')+'</h3>'+searchHTML()+'<div style="height:8px"></div>'+filtersHTML()+creditHTML()}
+  else if(S.tab==='routes'){h=searchHTML();
+    if(S.pick){h+='<h2 style="margin-top:12px">'+S.pick.list.length+' '+T('here')+'</h2><p class="small">'+T('choose')+'</p><div class="list">'+vis.filter(function(v){return S.pick.list.indexOf(v.ri)>=0}).map(itemHTML).join('')+'</div><p><button class="btn sm" id="pick-x">'+T('back')+'</button></p>'}
+    else{h+='<p class="small">'+T('showing')+' '+fmt(Math.min(S.more,vis.length))+' '+T('of')+' '+fmt(vis.length)+' · '+fmt(S.stats.perm)+' '+T('permits')+'</p>';
+      h+=vis.length?'<div class="list">'+vis.slice(0,S.more).map(itemHTML).join('')+'</div>':'<p>'+T('none')+'</p>';
+      if(vis.length>S.more)h+='<p><button class="btn" id="more">'+T('more')+'</button></p>'}}
+  else if(S.tab==='analysis')h=analysisHTML();
+  else h=aboutHTML();
+  $('body').innerHTML=h;
+}
+function creditHTML(){return'<div class="credit">'+T('credit1')+'<br><b>Shreyas Krishna Panda</b><br>'+T('credit2')+'</div>'}
+
+/* ---------- route card ---------- */
+function stPill(s){return'<span class="pill '+({valid:'good',expiring:'warn',expired:'bad',unknown:'unk'})[s]+'">'+T('st_'+s)+'</span>'}
+function strip(dep,r){var w=320,h=64,x=function(m){return 14+m/1440*(w-28)},s='<svg class="strip" viewBox="0 0 '+w+' '+h+'" role="img">';
+  for(var t=0;t<=24;t+=3){s+='<line x1="'+x(t*60)+'" y1="8" x2="'+x(t*60)+'" y2="46" stroke="#d9e1e6" stroke-width="1"/><text x="'+x(t*60)+'" y="60" font-size="9" text-anchor="middle" fill="#5b6b76">'+(t<10?'0':'')+t+'</text>'}
+  [0,1].forEach(function(k){var y=18+k*18;s+='<line x1="14" y1="'+y+'" x2="'+(w-14)+'" y2="'+y+'" stroke="#b9c4cb" stroke-width="1"/>';dep[k].forEach(function(m){s+='<rect x="'+(x(m)-1.6)+'" y="'+(y-6)+'" width="3.2" height="12" fill="'+(k?'#c8962a':'#0b6e6e')+'"/>'})});
+  s+='</svg><div class="small"><span style="color:#0b6e6e;font-weight:700">▮</span> '+esc(nn(r.o))+' → '+esc(nn(r.d))+' ('+dep[0].length+') &nbsp; <span style="color:#c8962a;font-weight:700">▮</span> '+esc(nn(r.d))+' → '+esc(nn(r.o))+' ('+dep[1].length+')</div>';return s}
+function gmap(n){return'https://www.google.com/maps/@?api=1&map_action=map&basemap=satellite&zoom=17&center='+n[2]+'%2C'+n[3]}
+function routeHTML(ri){var r=D.routes[ri],v=null;vis.forEach(function(x){if(x.ri===ri)v=x});var ps=v?v.ps:r.p,tr=v?v.tr:r.tr;
+  var h='<button class="back" id="back">‹ '+T('back')+'</button><h2>'+esc(rname(r))+'</h2><div class="row"><span class="pill '+(r.c==='STA'?'sta':'rta')+'">'+T(r.c==='STA'?'t_sta':'t_rta')+'</span>';
+  if(INT&&r.stc){['valid','expiring','expired','unknown'].forEach(function(s,i){if(r.stc[i])h+='<span class="pill '+['good','warn','bad','unk'][i]+'">'+r.stc[i]+' '+T('st_'+s)+'</span>'})}
+  h+='</div><dl class="kv">';
+  h+='<dt>'+T('r_perm')+'</dt><dd>'+fmt(ps.length)+(ps.length<r.p.length?' ('+T('of')+' '+r.p.length+')':'')+'</dd>';
+  var ops={};ps.forEach(function(pi){var o=D.perm[pi][P_OP];if(o!=null)ops[o]=(ops[o]||0)+1});var ol=Object.keys(ops).sort(function(a,b){return ops[b]-ops[a]});
+  h+='<dt>'+T('r_ops')+'</dt><dd>'+ol.length+(ol.length?' · '+ol.slice(0,3).map(function(o){return esc(D.ops[o])+(ops[o]>1?' ('+ops[o]+')':'')}).join(', ')+(ol.length>3?' …':''):'')+'</dd>';
+  h+='<dt>'+T('r_km')+'</dt><dd>'+fmt(r.km)+' km'+(r.rd?'':' <span class="gap">'+T('km_est')+'</span>')+'</dd>';
+  if(r.c==='RTA'){h+='<dt>'+T('r_trips')+'</dt><dd>'+fmt(tr)+'</dd>';var all=r.dep[0].concat(r.dep[1]);if(all.length){h+='<dt>'+T('r_first')+'</dt><dd>'+hm(Math.min.apply(null,all))+' · '+hm(Math.max.apply(null,all))+'</dd>'}}
+  else{h+='<dt>'+T('r_trips')+'</dt><dd>'+fmt(tr)+' <span class="small">(STA list)</span></dd>';var kms={};ps.forEach(function(pi){var k=D.perm[pi][P_KM];if(k!=null)kms[k]=1});h+='<dt>'+T('stated')+'</dt><dd>'+Object.keys(kms).join(', ')+' km</dd>'}
+  h+='<dt>'+T('r_bus')+'</dt><dd>'+fmt(r.veh)+'</dd>';
+  h+='<dt>'+T('r_auth')+'</dt><dd>'+r.rtas.map(rtaN).map(esc).join(', ')+'</dd>';
+  if(r.svc&&r.svc.length)h+='<dt>'+T('r_svc')+'</dt><dd>'+esc(r.svc.join(', '))+'</dd>';
+  h+='<dt>'+T('r_dist')+'</dt><dd>'+r.ds.map(distN).map(esc).join(', ')+'</dd>';
+  h+='<dt>'+T('r_fare')+'</dt><dd><span class="gap">'+T('notgiven')+'</span></dd>';
+  if(INT)h+='<dt>'+T('r_veh')+'</dt><dd><span class="gap">'+T('needvahan')+'</span></dd>';
+  h+='</dl>';
+  if(r.c==='RTA'&&(r.dep[0].length||r.dep[1].length))h+='<h3>'+T('deps')+'</h3>'+strip(r.dep,r);
+  h+='<h3>'+T('stops')+' ('+r.s.length+')</h3><ol class="stops">';
+  r.s.forEach(function(i){var n=D.nodes[i];h+='<li class="'+n[4]+'"><span>'+esc(nn(i))+(n[4]==='e'?'<em>'+T('est')+'</em>':n[4]==='p'?'<em>'+T('prob')+'</em>':'')+'</span><a href="'+gmap(n)+'" target="_blank" rel="noopener">'+T('sat')+' ↗</a></li>'});
+  if(INT&&r.xn)r.xn.forEach(function(x){h+='<li class="x"><span>'+esc(x)+'<em>'+T('notloc')+'</em></span></li>'});
+  h+='</ol>';
+  if(r.m&&r.m.length)h+='<p class="small"><b>'+T('otherstops')+':</b> '+r.m.map(nn).map(esc).join(', ')+'</p>';
+  h+='<h3>'+T('plist')+' ('+ps.length+')</h3>';
+  if(INT){h+='<div class="list">';ps.slice(0,80).forEach(function(pi){var p=D.perm[pi];
+      h+='<div class="item" style="border-left-color:'+({valid:'#1f8a4c',expiring:'#c77700',expired:'#c0392b',unknown:'#7b8794'})[p[P_ST]]+'"><b>'+esc(p[P_NO])+' '+stPill(p[P_ST])+'</b><span>'+esc(opN(p[P_OP]))+' · '+esc((p[P_VEH]||[]).join(', '))+(p[P_SVC]?' · '+esc(p[P_SVC]):'')+'</span><span>'+T('r_val')+': '+esc(p[P_VF]||'?')+' → '+esc(p[P_VT]||'?')+(p[P_SEATS]?' · '+T('seats')+' '+p[P_SEATS]:'')+(p[P_AGE]!=null?' · '+T('age')+' '+p[P_AGE]+' '+T('yrs'):'')+'</span>';
+      (p[P_NOTES]||[]).forEach(function(n){h+='<div class="note">'+esc(n)+'</div>'});h+='</div>'});
+    if(ps.length>80)h+='<p class="small">+ '+(ps.length-80)+'</p>';h+='</div>'}
+  else{h+='<div class="tw"><table><tr><th>'+T('f_op')+'</th><th>'+T('r_svc')+'</th><th class="n">'+T('n_perm')+'</th></tr>';var agg={};ps.forEach(function(pi){var p=D.perm[pi],k=opN(p[P_OP])+'|'+(p[P_SVC]||'');agg[k]=(agg[k]||0)+1});
+    Object.keys(agg).sort(function(a,b){return agg[b]-agg[a]}).slice(0,60).forEach(function(k){var a=k.split('|');h+='<tr><td>'+esc(a[0])+'</td><td>'+esc(a[1])+'</td><td class="n">'+agg[k]+'</td></tr>'});h+='</table></div>'}
+  return h}
+function openRoute(ri){S.sel=ri;S.selStop=null;render();drawRoutes();drawSel();fitRoute(ri);$('body').scrollTop=0}
+function stopHTML(i){var n=D.nodes[i],h='<button class="back" id="back">‹ '+T('back')+'</button><h2>'+esc(nn(i))+(n[1]&&lang==='hi'?' <span class="small">'+esc(n[0])+'</span>':n[1]?' <span class="small">'+esc(n[1])+'</span>':'')+'</h2>';
+  h+='<div class="row">'+(n[8]?'<span class="pill warn">'+T('lg_hub')+'</span>':'')+'<span class="pill '+(n[4]==='v'?'good':n[4]==='p'?'unk':'warn')+'">'+T('lg_'+n[4])+'</span><a class="btn sm" href="'+gmap(n)+'" target="_blank" rel="noopener">Google '+T('sat')+' ↗</a></div><dl class="kv">';
+  if(n[9]!=null)h+='<dt>'+T('f_dist')+'</dt><dd>'+esc(distN(n[9]))+'</dd>';
+  if(n[5])h+='<dt>'+T('s_src')+'</dt><dd>'+esc(n[5].replace(/\+/g,', '))+(n[13]&&n[13].toLowerCase()!==n[0].toLowerCase()?' ('+esc(n[13])+')':'')+'</dd>';
+  h+='<dt>'+T('n_routes')+'</dt><dd>'+fmt(n[6])+'</dd><dt>'+T('n_trips')+'</dt><dd>'+fmt(n[7])+'</dd></dl>';
+  if(INT&&n[11]&&n[11].length>1)h+='<p class="small"><b>'+T('s_var')+':</b> '+n[11].map(esc).join(', ')+'</p>';
+  if(n[12]&&n[12].length)h+='<p><span class="pill mm">MMGBY</span> '+T('s_mm')+': '+n[12].map(function(id){var m=null;D.mm.forEach(function(x){if(x.id===id)m=x});return m?esc(id+'. '+m.o+' – '+m.d):esc(id)}).join('; ')+'</p>';
+  var rs=vis.filter(function(v){return v.r.s.indexOf(i)>=0||(v.r.m||[]).indexOf(i)>=0});
+  h+='<h3>'+T('s_routes')+' ('+rs.length+')</h3><div class="list">'+rs.slice(0,50).map(itemHTML).join('')+'</div>';if(rs.length>50)h+='<p class="small">+ '+(rs.length-50)+'</p>';return h}
+function openStop(i){S.selStop=i;S.sel=null;drawSel();render();if(window.innerWidth<820&&S.sheet===0)setSheet(1);$('body').scrollTop=0;
+  clearL('sel');var n=D.nodes[i];layers.sel=L.layerGroup([L.circleMarker([n[2],n[3]],{renderer:canvas,interactive:false,radius:11,color:'#ffffff',weight:4,fillColor:'#c8962a',fillOpacity:.9})]).addTo(map)}
+
+/* ---------- analysis ---------- */
+function analysisHTML(){var tabs=['load','gap','mm'];if(INT)tabs=['load','gap','comp','mm','inter'];
+  var h='<div class="sub">'+tabs.map(function(t){return'<button data-an="'+t+'" aria-pressed="'+(S.an===t)+'">'+T('a_'+t)+'</button>'}).join('')+'</div>';
+  var m=D.meta;
+  if(S.an==='load'){h+='<h2>'+T('load_h')+'</h2><p class="small">'+T('load_p')+'</p><div class="legend">';for(var i=0;i<5;i++)h+='<div>'+line(C_LOAD[i],0,[1.6,2.4,3.4,4.6,6][i])+T('load_c',i)+'</div>';h+='</div>';
+    h+='<div class="tiles" style="margin-top:10px">'+tile(fmt(m.network_km)+' km',T('load_net'))+tile(fmt(m.single_km)+' km',T('load_single'))+tile(fmt(m.heavy_km)+' km',T('load_heavy'))+'</div>';
+    h+='<h3>'+T('load_top')+'</h3><div class="list">'+vis.slice(0,12).map(itemHTML).join('')+'</div>';
+    var one=vis.filter(function(v){return v.r.p.length===1}).length;h+='<h3>'+T('load_one')+'</h3><p><b style="font-size:20px;color:var(--teal-d)">'+fmt(one)+'</b> '+T('of')+' '+fmt(vis.length)+'</p>'}
+  else if(S.an==='gap'){h+='<h2>'+T('gap_h')+'</h2><p class="small">'+T('gap_p')+'</p><div class="fgrid"><div><label class="f" for="g-thr">'+T('gap_thr')+'</label><select id="g-thr">'+m.thr.map(function(t,i){return opt(i,fmt(t),S.gapT)}).join('')+'</select></div><div style="display:flex;align-items:flex-end"><label style="font-size:12.5px;font-weight:600;display:flex;gap:6px;align-items:center;min-height:42px"><input type="checkbox" id="g-mm"'+(S.gapMM?' checked':'')+' style="width:20px;height:20px">'+T('gap_mm')+'</label></div></div>';
+    var rows=D.gapd.map(function(g,i){var a=g[S.gapT*3],u=g[S.gapT*3+(S.gapMM?2:1)];return[i,a,u,a?u/a:0]}).filter(function(r){return(S.f.dist===''||r[0]===+S.f.dist)&&(!S.f.div||D.dist[r[0]].dv===S.f.div)});
+    var ta=0,tu=0;rows.forEach(function(r){ta+=r[1];tu+=r[2]});rows.sort(function(a,b){return b[2]-a[2]});
+    h+='<div class="tiles" style="margin-top:10px">'+tile(fmt(ta),T('gap_hab'))+tile(fmt(tu),T('gap_un'))+tile((ta?Math.round(tu/ta*100):0)+'%',T('gap_share'))+'</div>';
+    h+='<div class="tw" style="margin-top:10px"><table><tr><th>'+T('f_dist')+'</th><th class="n">'+T('gap_hab')+'</th><th class="n">'+T('gap_un')+'</th><th class="n">'+T('gap_share')+'</th></tr>';
+    rows.forEach(function(r){h+='<tr><td>'+esc(distN(r[0]))+'<div class="bar"><i style="width:'+Math.round(r[3]*100)+'%"></i></div></td><td class="n">'+fmt(r[1])+'</td><td class="n">'+fmt(r[2])+'</td><td class="n">'+Math.round(r[3]*100)+'%</td></tr>'});h+='</table></div>'}
+  else if(S.an==='comp'&&INT){var st=m.status;h+='<h2>'+T('comp_h')+'</h2><p class="small">'+T('comp_p')+'</p><div class="tiles" style="grid-template-columns:repeat(2,1fr)">'+['valid','expiring','expired','unknown'].map(function(s,i){return'<div class="tile" style="border-left:5px solid '+['#1f8a4c','#c77700','#c0392b','#7b8794'][i]+'"><b>'+fmt(st[i])+'</b><span>'+T('st_'+s)+'</span></div>'}).join('')+'</div>';
+    var pr=function(p,pi){return'<button class="item" '+(p[P_RT]!=null?'data-r="'+p[P_RT]+'"':'')+' style="border-left-color:'+(p[P_ST]==='expired'?'#c0392b':'#c77700')+'"><b>'+esc(p[P_NO])+' <span class="small">'+esc(p[P_VT]||'')+'</span></b><span>'+esc(opN(p[P_OP]))+' · '+esc((p[P_VEH]||[]).join(', '))+' · '+esc(rtaN(p[P_RTA]))+'</span><span>'+esc(p[P_NAME]||'')+'</span></button>'};
+    var ex=D.perm.filter(function(p){return p[P_ST]==='expiring'&&p[P_CLS]!=='MMGBY'}).sort(function(a,b){return a[P_VT]<b[P_VT]?-1:1});
+    h+='<h3>'+T('comp_exp')+' ('+ex.length+')</h3><div class="list">'+ex.slice(0,S.more).map(pr).join('')+'</div>';if(ex.length>S.more)h+='<p><button class="btn" id="more">'+T('more')+'</button></p>';
+    var ed=D.perm.filter(function(p){return p[P_ST]==='expired'&&p[P_CLS]!=='MMGBY'}).sort(function(a,b){return a[P_VT]<b[P_VT]?1:-1});
+    h+='<h3>'+T('comp_expd')+' ('+ed.length+')</h3><div class="list">'+ed.slice(0,40).map(pr).join('')+'</div>'+(ed.length>40?'<p class="small">+ '+(ed.length-40)+'</p>':'');
+    h+='<h3>'+T('comp_dbl')+'</h3><p><b style="font-size:20px;color:var(--teal-d)">'+fmt(m.dbl)+'</b></p><p class="small">'+T('comp_ddbl')+': '+m.ddbl+'</p>';
+    h+='<h3>'+T('comp_missing')+'</h3><p><span class="gap" style="display:block;padding:8px 10px;font-weight:500;line-height:1.5">'+T('comp_miss_list')+'</span></p>';
+    h+='<h3>'+T('comp_unl')+'</h3><p><b style="font-size:20px;color:var(--teal-d)">'+fmt(m.names_unl)+'</b></p><p class="small">'+T('comp_unl_p')+'</p>';
+    h+='<h3>'+T('comp_chk')+'</h3><div class="tw"><table>'+m.checks.map(function(c){return'<tr><td>'+esc(c[0])+'</td><td class="n">'+fmt(c[1])+'</td></tr>'}).join('')+'</table></div>'}
+  else if(S.an==='mm'){h+='<h2>'+T('mm_h')+'</h2><p class="small">'+T('mm_p')+'</p><div class="tiles">'+tile(m.mm_routes,T('mm_r'))+tile(m.mm_meet,T('mm_m'))+tile(m.mm_touch,T('mm_t'))+'</div>';
+    h+='<p style="margin-top:10px"><label style="font-weight:600;display:flex;gap:8px;align-items:center;min-height:42px"><input type="checkbox" id="mm-on"'+(S.mm?' checked':'')+' style="width:22px;height:22px">'+line(C_MM)+T('mm_show')+'</label></p>';
+    var ms=[];D.nodes.forEach(function(n,i){if(n[12]&&n[12].length&&n[6]>0)ms.push(i)});ms.sort(function(a,b){return D.nodes[b][6]-D.nodes[a][6]});
+    h+='<h3>'+T('mm_list')+'</h3><div class="list">'+ms.slice(0,40).map(function(i){var n=D.nodes[i];return'<button class="item" data-s="'+i+'" style="border-left-color:'+C_MM+'"><b>'+esc(nn(i))+'</b><span>'+n[6]+' '+T('n_routes')+' · MMGBY: '+n[12].length+'</span></button>'}).join('')+'</div>';
+    if(INT){var mp=D.perm.filter(function(p){return p[P_CLS]==='MMGBY'});h+='<h3>'+T('mm_reg')+' ('+mp.length+')</h3><div class="tw"><table><tr><th>'+T('n_perm')+'</th><th>'+T('n_routes')+'</th><th>'+T('veh')+'</th></tr>'+mp.map(function(p){return'<tr><td>'+esc(p[P_NO])+'</td><td>'+esc(p[P_NAME]||'')+'<div class="small">'+esc(opN(p[P_OP]))+'</div>'+(p[P_NOTES]||[]).map(function(n){return'<div class="note">'+esc(n)+'</div>'}).join('')+'</td><td>'+esc((p[P_VEH]||[]).join(', '))+'</td></tr>'}).join('')+'</table></div>'}}
+  else if(S.an==='inter'&&INT){h+='<h2>'+T('in_h')+'</h2><p class="small">'+T('in_p')+'</p>';var by={};D.perm.forEach(function(p){if(p[P_CLS]==='STA')by[p[P_STATE]]=(by[p[P_STATE]]||0)+1});
+    h+='<div class="tw"><table><tr><th>'+T('in_state')+'</th><th class="n">'+T('in_list')+'</th></tr>'+Object.keys(by).sort(function(a,b){return by[b]-by[a]}).map(function(s){return'<tr><td>'+esc(s)+'</td><td class="n">'+by[s]+'</td></tr>'}).join('')+'</table></div>';
+    h+='<h3>31-07-2025</h3><div class="tw"><table><tr><th>'+T('in_state')+'</th><th class="n">'+T('in_sanc')+'</th><th class="n">'+T('in_iss')+'</th><th class="n">'+T('in_vac')+'</th></tr>'+D.vact.filter(function(v){return v.label==='योग'}).map(function(v){return'<tr><td>'+esc(v.state_hi)+'</td><td class="n">'+esc(v.raw[0])+'</td><td class="n">'+esc(v.raw[1])+'</td><td class="n"><b>'+esc(v.raw[2])+'</b></td></tr>'}).join('')+'</table></div>';
+    var vv=D.vac.filter(function(v){return v.vacant>0}).sort(function(a,b){return b.vacant-a.vacant}).slice(0,40);
+    h+='<h3>'+T('in_routes')+'</h3><div class="tw"><table><tr><th>'+T('n_routes')+'</th><th class="n">'+T('in_sanc')+'</th><th class="n">'+T('in_iss')+'</th><th class="n">'+T('in_vac')+'</th></tr>'+vv.map(function(v){return'<tr><td>'+esc(v.route_hi)+'<div class="small">'+esc(v.route_en)+' · '+esc(v.state_hi)+'</div></td><td class="n">'+v.sanctioned+'</td><td class="n">'+v.issued+'</td><td class="n"><b>'+v.vacant+'</b></td></tr>'}).join('')+'</table></div>';
+    var cs=m.cs||{};h+='<h3>'+T('in_cs')+'</h3><p>'+Object.keys(cs).map(function(k){return esc(k)+': '+cs[k]}).join(' · ')+'</p>'}
+  return h}
+
+/* ---------- about ---------- */
+function aboutHTML(){var m=D.meta,hi=lang==='hi';
+  var h='<h2>'+T('about_h')+'</h2>';
+  if(!hi){h+='<p>This map shows the regular bus network of Chhattisgarh as recorded in the permit and timetable files of the Transport Department. MMGBY routes are kept separate and appear only as an overlay.</p>'
+  +'<h3>What is counted</h3><dl class="kv"><dt>RTA permits</dt><dd>'+fmt(m.permits_rta)+'</dd><dt>STA interstate permits</dt><dd>'+fmt(m.permits_sta)+'</dd><dt>MMGBY survey permits</dt><dd>'+fmt(m.permits_mm)+' (overlay only)</dd><dt>Routes on the map</dt><dd>'+fmt(m.routes)+' ('+fmt(m.routes_rta)+' RTA, '+fmt(m.routes_sta)+' STA)</dd><dt>Stops located</dt><dd>'+fmt(m.stops_v)+' verified, '+fmt(m.stops_p)+' probable, '+fmt(m.stops_e)+' estimated</dd><dt>Road legs</dt><dd>'+fmt(m.edges_road)+' follow mapped roads, '+fmt(m.edges_straight)+' are straight connectors</dd></dl>'
+  +'<p class="small">A route here means all permits that run between the same two end points through the same main towns. Trips a day are counted from the rows of the division timetables. Route km is the length drawn on the map, because the division files do not give a route length.</p>'
+  +'<h3>Sources and licences</h3><ul class="small" style="padding-left:18px">'
+  +'<li>Permit and timetable data: five division workbooks of the Transport Department (Raipur and Jagdalpur dated 19-12-2025, Durg, Bilaspur, Ambikapur), the STA permit list with vehicle age as on 01-06-2026, and the STA interstate statement dated 31-07-2025. Departmental data.</li>'
+  +'<li>MMGBY: department list of selected routes for Bastar and Sarguja (118 routes) and the GTFS survey sheets.</li>'
+  +'<li>Stop coordinates: PMGSY GeoSadak habitations, Ministry of Rural Development, Government Open Data License India; GeoNames, CC BY 4.0; OpenStreetMap contributors, ODbL.</li>'
+  +'<li>Road lines: OpenStreetMap roads, routed with OSRM. They are not GPS traces. No VLTD data was supplied.</li>'
+  +'<li>Imagery: Sentinel-2 cloudless 2024 by EOX IT Services GmbH, contains modified Copernicus Sentinel data 2024, CC BY-NC-SA 4.0. Resolution is about 10 to 40 m. Use the Satellite link on any stop for sharper imagery.</li>'
+  +'<li>District and state boundaries: OpenStreetMap. They are indicative and are not an authoritative boundary record.</li>'
+  +'<li>Habitation population for the coverage gap: PMGSY GeoSadak.</li></ul>'
+  +'<h3>How stops were located</h3><p class="small">Each stop was matched in route order. A match was kept only if the timetable allows the bus to cover the distance. Verified means the name matches a gazetteer entry on the corridor. Probable means a spelling variant on the corridor. Estimated stops are placed along the road between their neighbours. Coordinates are gazetteer points, not surveyed bus stops.</p>'
+  +'<h3>Limits</h3><p class="small">Fare, vehicle fitness, insurance, tax and PUC status, bus stand list, GPS traces and contract carriage permits were not in the files and are marked as not provided. Hindi place names are shown only where OpenStreetMap or GeoNames has one. Other names stay as written in the permit record.</p>'}
+  else{h+='<p>यह मानचित्र परिवहन विभाग की परमिट एवं समय-सारणी फ़ाइलों में दर्ज छत्तीसगढ़ का नियमित बस नेटवर्क दिखाता है। एमएमजीबीवाई मार्ग अलग रखे गए हैं और केवल ओवरले के रूप में दिखते हैं।</p>'
+  +'<h3>क्या गिना गया</h3><dl class="kv"><dt>आरटीए परमिट</dt><dd>'+fmt(m.permits_rta)+'</dd><dt>एसटीए अंतर्राज्यीय परमिट</dt><dd>'+fmt(m.permits_sta)+'</dd><dt>एमएमजीबीवाई सर्वे परमिट</dt><dd>'+fmt(m.permits_mm)+' (केवल ओवरले)</dd><dt>मानचित्र पर मार्ग</dt><dd>'+fmt(m.routes)+' ('+fmt(m.routes_rta)+' आरटीए, '+fmt(m.routes_sta)+' एसटीए)</dd><dt>चिह्नित स्टॉप</dt><dd>'+fmt(m.stops_v)+' सत्यापित, '+fmt(m.stops_p)+' संभावित, '+fmt(m.stops_e)+' अनुमानित</dd><dt>सड़क खंड</dt><dd>'+fmt(m.edges_road)+' मानचित्रित सड़क पर, '+fmt(m.edges_straight)+' सीधी रेखा</dd></dl>'
+  +'<p class="small">यहां एक मार्ग का अर्थ है वे सभी परमिट जो समान दो अंतिम बिंदुओं के बीच समान मुख्य कस्बों से होकर चलते हैं। प्रतिदिन फेरे संभागीय समय-सारणी की पंक्तियों से गिने गए हैं। मार्ग किमी मानचित्र पर खींची गई लंबाई है, क्योंकि संभागीय फ़ाइलों में मार्ग लंबाई नहीं है।</p>'
+  +'<h3>स्रोत एवं लाइसेंस</h3><ul class="small" style="padding-left:18px">'
+  +'<li>परमिट एवं समय-सारणी: परिवहन विभाग की पांच संभागीय वर्कबुक (रायपुर एवं जगदलपुर दिनांक 19-12-2025, दुर्ग, बिलासपुर, अंबिकापुर), एसटीए परमिट सूची (वाहन आयु 01-06-2026 की स्थिति में) तथा एसटीए अंतर्राज्यीय विवरण दिनांक 31-07-2025। विभागीय डेटा।</li>'
+  +'<li>एमएमजीबीवाई: बस्तर एवं सरगुजा हेतु चयनित मार्गों की विभागीय सूची (118 मार्ग) एवं जीटीएफएस सर्वे शीट।</li>'
+  +'<li>स्टॉप निर्देशांक: पीएमजीएसवाई जियोसड़क बसाहटें, ग्रामीण विकास मंत्रालय, Government Open Data License India; GeoNames, CC BY 4.0; OpenStreetMap योगदानकर्ता, ODbL।</li>'
+  +'<li>सड़क रेखाएं: OpenStreetMap सड़कें, OSRM से मार्गित। ये जीपीएस ट्रेस नहीं हैं। वीएलटीडी डेटा उपलब्ध नहीं कराया गया।</li>'
+  +'<li>चित्र: Sentinel-2 cloudless 2024, EOX IT Services GmbH, संशोधित Copernicus Sentinel डेटा 2024 सहित, CC BY-NC-SA 4.0। विभेदन लगभग 10 से 40 मीटर। अधिक स्पष्ट चित्र हेतु किसी भी स्टॉप का सैटेलाइट लिंक खोलें।</li>'
+  +'<li>जिला एवं राज्य सीमाएं: OpenStreetMap। ये सांकेतिक हैं, आधिकारिक सीमा अभिलेख नहीं।</li>'
+  +'<li>सेवा अंतर हेतु बसाहट जनसंख्या: पीएमजीएसवाई जियोसड़क।</li></ul>'
+  +'<h3>स्टॉप का स्थान कैसे तय हुआ</h3><p class="small">प्रत्येक स्टॉप का मिलान मार्ग क्रम में किया गया। मिलान तभी रखा गया जब समय-सारणी के अनुसार बस वह दूरी तय कर सकती हो। सत्यापित: नाम कॉरिडोर पर गजेटियर प्रविष्टि से मेल खाता है। संभावित: कॉरिडोर पर वर्तनी भिन्नता। अनुमानित स्टॉप पड़ोसी स्टॉप के बीच सड़क पर रखे गए हैं। निर्देशांक गजेटियर बिंदु हैं, सर्वेक्षित बस स्टॉप नहीं।</p>'
+  +'<h3>सीमाएं</h3><p class="small">किराया, वाहन फिटनेस, बीमा, कर एवं पीयूसी स्थिति, बस स्टैंड सूची, जीपीएस ट्रेस तथा ठेका गाड़ी परमिट फ़ाइलों में नहीं थे और "उपलब्ध नहीं" दर्शाए गए हैं। हिंदी स्थान नाम वहीं दिखते हैं जहां OpenStreetMap या GeoNames में उपलब्ध हैं। शेष नाम परमिट अभिलेख के अनुसार हैं।</p>'}
+  return h+creditHTML()}
+
+/* ---------- events ---------- */
+function refresh(){applyFilter();render();drawRoutes();drawHubs()}
+var qTimer=null;
+document.addEventListener('click',function(e){var t=e.target.closest('button,[data-r],[data-s]');if(!t)return;
+  if(t.id==='l-en'||t.id==='l-hi'){lang=t.id==='l-hi'?'hi':'en';buildOpSel();render();drawDistricts();drawHubs();drawSel();setAttr();return}
+  if(t.dataset.tab){if(S.tab==='analysis'&&S.an==='load'&&t.dataset.tab==='routes'){}S.tab=t.dataset.tab;S.sel=null;S.selStop=null;S.pick=null;drawSel();if(S.tab==='analysis'&&S.an==='mm'){S.mm=true;drawMM()}render();drawRoutes();if(window.innerWidth<820&&S.sheet===0)setSheet(1);return}
+  if(t.dataset.dim){S.dim=t.dataset.dim;render();drawRoutes();return}
+  if(t.dataset.an){S.an=t.dataset.an;S.more=60;if(S.an==='mm'){S.mm=true;drawMM()}render();drawRoutes();return}
+  if(t.dataset.r){openRoute(+t.dataset.r);return}
+  if(t.dataset.s){openStop(+t.dataset.s);var n=D.nodes[+t.dataset.s];map.setView([n[2],n[3]],Math.max(map.getZoom(),11));return}
+  if(t.id==='back'){S.sel=null;S.selStop=null;drawSel();render();drawRoutes();return}
+  if(t.id==='pick-x'){S.pick=null;render();return}
+  if(t.id==='more'){S.more+=80;render();return}
+  if(t.id==='f-clear'){S.f={div:'',dist:'',rta:'',op:'',type:'',status:'',q:''};refresh();return}
+});
+document.addEventListener('change',function(e){var t=e.target,m={'f-div':'div','f-dist':'dist','f-rta':'rta','f-op':'op','f-type':'type','f-status':'status'};
+  if(m[t.id]){S.f[m[t.id]]=t.value;if(t.id==='f-div')S.f.dist='';refresh();
+    if((t.id==='f-dist'&&t.value!=='')){var d=B.districts[+t.value];map.fitBounds(L.polygon(d.r).getBounds(),{paddingTopLeft:[20,70],paddingBottomRight:window.innerWidth<820?[20,160]:[430,20]})}return}
+  if(t.id==='g-thr'){S.gapT=+t.value;render();drawRoutes();return}
+  if(t.id==='g-mm'){S.gapMM=t.checked;render();drawRoutes();return}
+  if(t.id==='mm-on'){S.mm=t.checked;drawMM();return}});
+document.addEventListener('input',function(e){if(e.target.id!=='f-q')return;var v=e.target.value;clearTimeout(qTimer);qTimer=setTimeout(function(){S.f.q=v;S.pick=null;applyFilter();if(S.tab==='overview'){S.tab='routes'}S.sel=null;S.selStop=null;drawSel();render();drawRoutes();var q=$('f-q');if(q){q.focus();q.setSelectionRange(v.length,v.length)}},350)});
+(function(){var h=$('handle'),y0=null,h0=0,moved=false,p=$('panel');
+  h.addEventListener('pointerdown',function(e){y0=e.clientY;h0=p.offsetHeight;moved=false;h.setPointerCapture(e.pointerId);p.style.transition='none'});
+  h.addEventListener('pointermove',function(e){if(y0==null)return;var d=y0-e.clientY;if(Math.abs(d)>6)moved=true;p.style.height=Math.max(120,Math.min(window.innerHeight-62,h0+d))+'px'});
+  h.addEventListener('pointerup',function(e){if(y0==null)return;p.style.transition='';var H=p.offsetHeight,W=window.innerHeight;p.style.height='';y0=null;
+    if(!moved){setSheet(((S.sheet==null?1:S.sheet)+1)%3);return}setSheet(H<W*0.3?0:H<W*0.68?1:2)});
+  h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){setSheet(((S.sheet==null?1:S.sheet)+1)%3)}})})();
+function buildOpSel(){var c={};D.perm.forEach(function(p){if(p[P_CLS]!=='MMGBY'&&p[P_OP]!=null)c[p[P_OP]]=(c[p[P_OP]]||0)+1});
+  OPSEL=Object.keys(c).sort(function(a,b){return c[b]-c[a]||D.ops[a].localeCompare(D.ops[b])}).map(function(o){return'<option value="'+o+'">'+esc(D.ops[o])+' ('+c[o]+')</option>'}).join('')}
+var attrC=null;function setAttr(){if(!attrC){map.eachLayer(function(){});attrC=document.querySelector('.leaflet-control-attribution')}if(attrC)attrC.textContent=T('attr')}
+
+/* ---------- start ---------- */
+Promise.all(['data.json','tiles.json','boundaries.json'].map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json()})})).then(function(a){
+  D=a[0];TM=a[1];B=a[2];INT=D.mode==='internal';
+  EG=D.edges.map(function(e){return dec(e[0])});
+  D.routes.forEach(function(r,i){var pr=routeParts(r);RL[i]=pr;RB[i]=bboxOf(pr[0].concat(pr[1]))});
+  buildOpSel();
+  var mob=window.innerWidth<820;
+  map=L.map('map',{zoomControl:false,minZoom:6,maxZoom:15,zoomSnap:0.5,maxBounds:[[14.5,76],[27.5,88.5]],maxBoundsViscosity:.8,preferCanvas:true,attributionControl:false});
+  L.control.attribution({position:mob?'topleft':'bottomleft',prefix:false}).addTo(map);
+  L.control.zoom({position:mob?'topright':'topleft'}).addTo(map);
+  canvas=L.canvas({padding:.3,tolerance:8});
+  new Sat({minZoom:6,maxZoom:15,keepBuffer:1,updateWhenIdle:true}).addTo(map);
+  setAttr();
+  map.fitBounds(B.bounds,{paddingTopLeft:[6,62],paddingBottomRight:mob?[6,176]:[420,10]});
+  if(mob){setSheet(0)}else S.sheet=1;
+  lastZf=zf();applyFilter();drawDistricts();render();drawRoutes();drawHubs();
+  var lastZf=null;map.on('click',onClick);map.on('zoomend',function(){toggleLabels();if(zf()!==lastZf){lastZf=zf();drawRoutes()}else drawStops();drawHubs()});map.on('moveend',function(){drawStops();drawHubs()});
+  $('load').style.display='none';
+  var hint=$('hint');hint.textContent=T('hint');setTimeout(function(){hint.style.opacity=0;setTimeout(function(){hint.style.display='none'},600)},7000);
+}).catch(function(e){$('loadmsg').textContent='Could not load the map data: '+e.message});
+
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+</script>
+</body>
+</html>
